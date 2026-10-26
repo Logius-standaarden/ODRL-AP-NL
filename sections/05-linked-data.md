@@ -1,0 +1,115 @@
+# Linked Data-integratie
+
+<div class="note" title="Placeholder">
+Tekst van de werkgroep. Hier komt hoe het profiel wordt opgenomen in het bredere Linked Data-speelveld, op Nederlands, Europees en internationaal niveau.
+</div>
+
+**Baseline.** [[ODRL-VOCAB]]: de ODRL-namespace en het profielmechanisme; [[ODRL-PROFILE-BP]].
+
+<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+
+- Gelokaliseerde labels en definities: @nl verplicht; @en of ontbrekend aanbevolen (voorbereid)
+- Groepering via SHACL: selectie/beperking shape idioom (voorbereid)
+- rightOperand als DatatypeProperty: IRI's toestaan; agenderen voor ODRL 3 (voorbereid)
+
+</div>
+
+## Eigenaarschap van vocabulaires en waardelijsten
+
+<div class="note" title="Placeholder">
+Tekst van de werkgroep. Hier komt de voorkeursladder voor elke term die het profiel nodig heeft: eerst een bestaand vocabulaire vinden, dan de term aandragen bij de verantwoordelijke beheerder, en pas als laatste redmiddel zelf een term minten.
+</div>
+
+<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+
+- Eigenaarschap van waardelijsten (AANDACHTSPUNT)
+- Principes(lijst?): zoeken / aandragen / zelf
+- Ontologieen hergebruiken of zelf definieren (voorbereid)
+- Voorkeursladder als opening van dit hoofdstuk: bestaand vocabulaire vinden, vocabulaire aandragen bij de verantwoordelijke, zelf minten als last resort
+
+</div>
+
+## Integratie in DCAT-AP-NL
+
+<div class="note" title="Placeholder">
+Tekst van de werkgroep. Hier komt de verwijzing vanuit een DCAT-AP-NL-record naar de policyset (het makkelijke deel) en hoe de verwezen beleidsdata bij harvesting wordt meegenomen (het moeilijke deel).
+</div>
+
+**Baseline.** [[DCAT-AP-NL]] en [[DCAT-3]] §6.4.22 (`odrl:hasPolicy`).
+
+<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+
+- DCAT-AP-NL
+- (SKOS / SBB) → DCAT voor catalogusbeschrijving
+- Stelselcatalogus
+- Vindbaarheid van beleid: Koppeling vanuit DCAT-AP-NL-record? (bij 4.5 Assets, voorbereid)
+- DCAT-AP-NL: omschrijven hoe DCAT het beleid ook fysiek kan vinden? hasPolicy toevoegen op DataService? (voorbereid)
+
+</div>
+
+## Nederlandse standaarden
+
+<div class="note" title="Placeholder">
+Tekst van de werkgroep. Hier komt welke Nederlandse standaarden en vocabulaires het profiel hergebruikt en waarvoor.
+</div>
+
+<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+
+- NL-SBB, ook grondslagen
+- NORA rollen mapping ([Rollen van organisaties bij gegevensuitwisseling](https://www.noraonline.nl/wiki/Rollen_van_organisaties_bij_gegevensuitwisseling), met per rol een mapping naar DCAT-AP-NL 3.0; zie ook [Rollen binnen gegevensmanagement](https://www.noraonline.nl/wiki/Rollen_binnen_gegevensmanagement))
+- CPRMV (regels.overheid.nl, ext. op CPSV-AP) (voorbereid)
+- AuthZEN: `apnl:conformsToPolicy` operator definieren (bij 4.6 Constraints en refinements, voorbereid)
+
+</div>
+
+## Europese standaarden
+
+<div class="note" title="Placeholder">
+Tekst van de werkgroep. Hier komt de aansluiting op de Europese vocabulaires en kaders.
+</div>
+
+<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+
+- ELI Legal Resource
+- EU LD benoemen: CPSV / RM(?), CCCEV / VC(?)
+- CCCEV: odrl:Constraint != m8g:Constraint; VC-formaat lenen? (voorbereid)
+- Verifiable Credentials
+- Data Privacy Vocabulary (GDPR; W3C-kern met EU-extensies)
+- DPV voor doel/grondslag-semantiek (voorbereid)
+
+</div>
+
+## Internationale vocabulaires
+
+<div class="note" title="Placeholder">
+Tekst van de werkgroep. Hier komt welke W3C- en andere internationale vocabulaires het profiel hergebruikt.
+</div>
+
+**Baseline.** Vocabulaires die [[ODRL]] 2.2 en [[ODRL-VIS]] al hergebruiken: rdf, rdfs, xsd (fundament en datatypes), dct en skos (metadata en termdefinities: `dct:title`, `dct:creator`, `dct:issued`, `dct:modified`, `dct:replaces`, `dct:isReplacedBy`, `skos:definition`, `skos:note`), vcard en foaf (partijen en typen); daarnaast de W3C-vocabulaires org (`org:Role`) en prov ([[PROV-O]]).
+
+<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+
+- DQV / PROV
+- DQV: verdieping met externe experts
+- prov:hadRole
+
+</div>
+
+## Vocabulairekeuze per begrip
+
+<div class="note" title="Placeholder">
+Tekst van de werkgroep. Hier komt per begrip uit het informatiemodel welke term uit welk vocabulaire het draagt.
+</div>
+
+<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+
+- Herkomst: `prov:hadPrimarySource` naar het besluit/de wet (bij 4.1 Policy, voorbereid)
+- `odrl:uid` identifier (bij 4.1 Policy, voorbereid)
+- Aanbod -> Verzoek -> Overeenkomst relaties: `prov:wasDerivedFrom` of `apnl:___` (bij 4.2 Offer, Request en Agreement, voorbereid)
+- Rol: `org:Role` ? (bij 4.3 Partijen, voorbereid)
+- Doelgroep: `apnl:....` ? (bij 4.3 Partijen, voorbereid)
+- Technische/organisatorische realisatie: dpv:OrganizationalMeasure dpv:TechnicalMeasure (bij 4.4 Regels, voorbereid)
+- Doelbinding: `odrl:purpose` naar `dpv:Purpose` (bij 4.6 Constraints en refinements, voorbereid)
+- Kanaal/verstrekkingsvorm: `odrl:deliveryChannel` -> ?? (bij 4.6 Constraints en refinements, voorbereid)
+
+</div>
