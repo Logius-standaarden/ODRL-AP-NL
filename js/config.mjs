@@ -10,9 +10,9 @@ loadRespecWithConfiguration({
   authors:
     [
       {
-        name: "Werkgroep Federatieve Toegangsverlening",
-        company: "VNG Realisatie",
-        companyURL: "https://vng.nl/artikelen/vng-realisatie"
+        name: "Michiel Trimpe",
+        company: "ICTU",
+        companyURL: "https://www.ictu.nl"
       }
     ],
   editors:
