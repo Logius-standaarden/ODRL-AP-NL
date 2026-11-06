@@ -17,11 +17,6 @@ loadRespecWithConfiguration({
     ],
   editors:
     [
-      {
-        name: "Werkgroep Federatieve Toegangsverlening",
-        company: "VNG Realisatie",
-        companyURL: "https://vng.nl/artikelen/vng-realisatie"
-      }
     ],
   localBiblio: {
     "ODRL": {
