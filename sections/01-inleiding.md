@@ -4,35 +4,40 @@
 
 ## Doel
 
+ODRL (Open Digital Rights Language) biedt een gestandaardiseerde, machine-leesbare taal voor het eenduidig beschrijven van rechten, beperkingen en verplichtingen met betrekking tot digitale content, gegevens en services.
+
+ODRL-AP-NL definieert een applicatieprofiel op ODRL waarmee gegevensaanbieders en -afnemers toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van overheidstaken eenduidig kunnen omschrijven en beschikbaar maken.
+
 <div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt waarvoor het profiel dient.
+Relatie met 'gewone' ODRL profielen expliciet maken. We zeggen nu applicatieprofiel omdat we expliciet niet een overheidsdomein definieren. (Maar suggereren wel hoe je dat zou moeten willen doen)
 </div>
 
 <div class="issue" title="Inbreng werksessie 6 oktober 2026">
-
 - Aandachtspunt uit de sessie: het document gaat al snel diep de techniek in. Voor "anderen" moet het doel, het nut en het toepassingsgebied van het profiel goed duidelijk gemaakt kunnen worden.
-
 </div>
 
 ## Doelgroep
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt voor wie het profiel bedoeld is.
-</div>
+Nederlandse overheden (Rijk, provincies, gemeenten en waterschappen) en instellingen uit de (semi-)publieke sector.
 
 ## Scope ("minimaal")
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt wat binnen en buiten de scope van het profiel valt.
-</div>
+toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van overheidstaken
+- richtlijnen en vocabulaires voor het uitdrukken van typische 'overheids' use cases:
+  - medewerker in organisatie en afdeling
+  - doelbinding
+  - juridisch brede doelgroepen (alle burgers met atrributen X en Y)
+- relatie met andere modellen
+  - integratie met DCAT-AP-NL (vraag Niels Hofmann tzt om verwijzing van DCAT-AP-NL naar ODRL-AP-NL)
+- aanbevelingen en vereisten voor specifiek modelleren van domeincontexten
 
-<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+Buiten scope: 
+ - specifiek modelleren van domeincontexten zelf
+ - ODRL-beleid voor DQV-vereisten (beleid op datakwaliteit; geen toegangsbeleid voor gegevensverwerking)
 
-- Het toepassingsgebied is deels echt AP-NL-specifieke scope: inzicht bieden in de situaties waarin en waarop gegevens uitgewisseld of verwerkt mogen worden.
-- Randgevallen benoemen ter bespreking, wel of niet in scope:
-  - gebruik van ODRL-fragmenten in het Dataspace Protocol (DSP)
-  - ODRL-beleid voor DQV-vereisten (datakwaliteit)
 
+<div class="issue" title="Dataspace Protocol">
+@Rens: Hoe zou eventueel DSP gebruik hier in het profiel terugkomen?
 </div>
 
 ## Delta-principe
@@ -43,16 +48,24 @@ Tekst van de werkgroep. Hier komt hoe het profiel zich beperkt tot wat bovenop d
 
 ## Niveau van toegangsbeleid
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt op welke niveaus toegangsbeleid kan zitten en werken.
+<div class="issue" title="...">
+@Rob
 </div>
 
-<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+*Niet normatief*
 
-- Niveau: beleid / bedrijf / … / attributen, naar analogie van de MIM-niveaus
-- Elk beleid moet zeggen op welk niveau het zit en werkt: technisch toegangsbeleid voor één applicatie is iets anders dan beleid op een dataset, en dat is weer iets anders dan stelselbeleid over hoe je toegang tot data kunt of mag krijgen. Vergelijkbaar met de MIM-niveaus, maar dan voor toegangsbeleid. (toelichting uit de analyse)
+Relateren aan MIM: 2-3-4
 
-</div>
+1 - relatie domeinspecifieke ODRL profielen
+2 -
+3 -
+4 - wel in scope; niet perse normatief - odrl evaluator of AuthZEN dynamiek
+
+----
+
+- Stelselniveau (RvIG aansluitvoorwaarden; Federatief Datastelsels)
+- Omschrijvende policy op een publieke dataset (DCAT-AP-NL niveau)
+- Voor een applicatie op echt specifieke velden/kolommen in tabellen/resultaten
 
 ## Leeswijzer
 

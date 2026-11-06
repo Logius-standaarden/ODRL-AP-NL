@@ -13,20 +13,15 @@ loadRespecWithConfiguration({
         name: "Michiel Trimpe",
         company: "ICTU",
         companyURL: "https://www.ictu.nl"
-      }
+      },
       {
-        name: "Mark Westbroek", 
+        name: "Mark Westbroek",
         company: "Common Ground - VNG",
         companyURL: "https://www.commonground.nl"
       }
     ],
   editors:
     [
-      {
-        name: "Werkgroep Federatieve Toegangsverlening",
-        company: "VNG Realisatie",
-        companyURL: "https://vng.nl/artikelen/vng-realisatie"
-      }
     ],
   localBiblio: {
     "ODRL": {
