@@ -13,7 +13,7 @@ loadRespecWithConfiguration({
         name: "Michiel Trimpe",
         company: "ICTU",
         companyURL: "https://www.ictu.nl"
-      }
+      },
       {
         name: "Mark Westbroek", 
         company: "Common Ground - VNG",
