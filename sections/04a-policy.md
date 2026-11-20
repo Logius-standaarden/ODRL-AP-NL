@@ -16,3 +16,13 @@ Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op odrl:Policy.
 - Versionering: eigen versie, deprecated Temporal Profile, of voorschot op ODRL3 (voorbereid)
 
 </div>
+
+## Beleidssoorten {#im-beleidssoorten}
+
+Het profiel gebruikt vier beleidssoorten: `odrl:Set`, `odrl:Offer`, `odrl:Request` en `odrl:Agreement`.
+
+De beleidssoorten `odrl:Ticket` en `odrl:Assertion` uit [[ODRL-VOCAB]] gebruikt het profiel niet.
+
+<div class="issue" title="Niet-gebruikte beleidssoorten">
+Te bespreken: of het profiel `odrl:Ticket` en `odrl:Assertion` verbiedt of alleen niet beschrijft, en of hetzelfde geldt voor `odrl:Privacy`.
+</div>

@@ -12,6 +12,8 @@ beschreven in [[rfc2119]].
 
 | Nederlandse term | ODRL-term | herkomst | sectie |
 |---|---|---|---|
+| partij | `odrl:Party` | ODRL 2.2 | [[[#im-partijen]]] |
+| doelgroep | `odrl:PartyCollection` | ODRL 2.2 | [[[#im-partijen]]] |
 | … | … | … | … |
 
 <div class="issue" title="Inbreng werksessie 6 oktober 2026">

@@ -62,6 +62,10 @@ Tekst van de werkgroep. Hier komt welke Nederlandse standaarden en vocabulaires 
 
 </div>
 
+### TOOI
+
+[[TOOI]] (Thesauri en Ontologieën voor Overheidsinformatie, KOOP) levert de identifiers van overheidsorganisaties en de begrippenschema's waarnaar het profiel verwijst. De registers en schema's staan in [[[#reg-tooi]]].
+
 ## Europese standaarden
 
 <div class="note" title="Placeholder">

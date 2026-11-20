@@ -46,26 +46,58 @@ Buiten scope:
 Tekst van de werkgroep. Hier komt hoe het profiel zich beperkt tot wat bovenop de baseline komt.
 </div>
 
-## Niveau van toegangsbeleid
-
-<div class="issue" title="...">
-@Rob
-</div>
+## Niveaus van toegangsbeleid {#niveaus}
 
 *Niet normatief*
 
-Relateren aan MIM: 2-3-4
+Toegangsbeleid bestaat op meerdere niveaus. Dit profiel onderscheidt twee assen: het object waartoe toegang wordt verleend, en de stap in de totstandkoming van het beleid.
+
+### Het object van het beleid
+
+| Niveau | Object | Vraag die het beleid beantwoordt | Voorbeeld |
+|---|---|---|---|
+| Stelsel | een afsprakenstelsel of voorziening | onder welke voorwaarden treedt een organisatie toe | het afsprakenstelsel van het Federatief Datastelsel; de aansluitvoorwaarden uit het Logisch Ontwerp BRP |
+| Dataset | een dataset uit een catalogus [[DCAT-AP-NL]] | onder welke voorwaarden krijgt een afnemer de dataset, en welke beperkingen gelden voor het gebruik | de systematische verstrekking uit de BRP |
+| Informatiemodel | objecttypen, attributen en relaties binnen de dataset | wat mag een afnemer binnen de dataset | de gegevens in de bijlagen van een autorisatiebesluit |
+| Applicatie | een API, met operaties en velden | welke gebruiker krijgt in welke context welke operatie en welke velden | het beleid dat een Policy Decision Point uitvoert, zie [[[#im-technisch-beleid]]] |
+
+Het informatiemodelniveau beschrijft de gegevens los van de techniek. Het applicatieniveau beschrijft de technische toegang. Dat niveau kan zich herhalen: in een keten heeft elke schakel eigen applicatiebeleid.
+
+### De stap in de totstandkoming
+
+Op elk niveau kan beleid drie stappen doorlopen: een aanbod (`odrl:Offer`), een verzoek (`odrl:Request`) en een overeenkomst (`odrl:Agreement`), zie [[[#im-beleidsrelaties]]]. Een aanbod stelt de voorwaarden voor iedere afnemer. Een overeenkomst legt vast wat voor één afnemer geldt.
+
+| Niveau | Aanbod | Overeenkomst |
+|---|---|---|
+| Stelsel | de toetredingsvoorwaarden | de toetreding van één organisatie |
+| Dataset | de voorwaarden waaronder de dataset wordt verstrekt | de verstrekking aan één afnemer, met haar beperkingen |
+| Informatiemodel | de gegevens die verstrekt kunnen worden | de gegevens die één afnemer krijgt |
+| Applicatie | de operaties en velden die een API biedt | de toegang van één applicatie of gebruiker |
+
+<div class="issue" title="Eén as of twee">
+Te bespreken: of aanbod en overeenkomst een eigen as zijn, zoals hier, of treden in dezelfde hiërarchie (aanbod op de dataset boven overeenkomst op de dataset). Beleid op stelselniveau is in de praktijk vrijwel altijd een aanbod.
+</div>
+
+<div class="issue" title="Relatie tussen de niveaus">
+Nog niet vastgelegd is hoe beleid op een lager niveau verwijst naar het beleid op het niveau erboven waarbinnen het geldt, en hoe de objecten van de niveaus aan elkaar hangen. Kandidaten: `prov:wasDerivedFrom` tussen de policies; `odrl:partOf` tussen de doelobjecten.
+</div>
+
+<div class="issue" title="Relatie met MIM">
+@Rob: de niveaus informatiemodel en applicatie relateren aan de niveaus 2, 3 en 4 van [[MIM]].
+</div>
+
+<div class="issue" title="Aantekeningen uit het overleg">
 
 1 - relatie domeinspecifieke ODRL profielen
 2 -
 3 -
 4 - wel in scope; niet perse normatief - odrl evaluator of AuthZEN dynamiek
 
-----
-
 - Stelselniveau (RvIG aansluitvoorwaarden; Federatief Datastelsels)
 - Omschrijvende policy op een publieke dataset (DCAT-AP-NL niveau)
 - Voor een applicatie op echt specifieke velden/kolommen in tabellen/resultaten
+
+</div>
 
 ## Leeswijzer
 

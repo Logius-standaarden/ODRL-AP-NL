@@ -8,9 +8,20 @@ Tekst van de werkgroep. Hier komt wanneer een policy of implementatie conform OD
 
 **Overzicht normatieve uitspraken**
 
-| nr | uitspraak | niveau (MOET / ZOU MOETEN / MAG) | sectie |
+| nr | uitspraak | niveau (MOET / AANBEVOLEN / MAG) | sectie |
 |---|---|---|---|
 | 1 | SHOULD: asset types (hiërarchieën) | ZOU MOETEN | [[[#im-assets]]] |
+| 2 | Een overheidsorganisatie als partij wordt geïdentificeerd met haar TOOI-identifier | AANBEVOLEN | [[[#im-partijen]]] |
+| 3 | Een doelgroep wordt gemodelleerd als PartyCollection, niet als Party | AANBEVOLEN | [[[#im-partijen]]] |
+| 4 | Een PartyCollection voor een maatschappelijke doelgroep draagt met `dct:type` het begrip uit een beheerd register (TOOI) | MOET | [[[#im-partijen]]] |
+| 5 | Een PartyCollection is met `skos:exactMatch` of `skos:closeMatch` gekoppeld aan verwante begrippen, zoals de DPV-categorie | MAG | [[[#im-partijen]]] |
+| 6 | Een Request op een aanbod verwijst met `prov:wasDerivedFrom` naar de Offer | MOET | [[[#im-beleidsrelaties]]] |
+| 7 | Een Agreement verwijst met `prov:wasDerivedFrom` naar de Offer die zij aanvaardt en naar de Request die zij beantwoordt | MOET | [[[#im-beleidsrelaties]]] |
+| 8 | Een constraint met `apnl:conformsToPolicy` heeft `apnl:verwerkingsverzoek` als leftOperand en een verwijzing naar technisch beleid als rightOperand | MOET | [[[#im-conformstopolicy]]] |
+| 9 | Een technische constraint is getypeerd als `dpv:TechnicalMeasure` en verwijst met `prov:wasDerivedFrom` naar de voorwaarden die zij afdwingt | AANBEVOLEN | [[[#im-conformstopolicy]]] |
+| 10 | Een voorwaarde die organisatorisch wordt ingevuld is getypeerd als `dpv:OrganisationalMeasure` | MAG | [[[#im-conformstopolicy]]] |
+| 11 | Eigenschappen uit `properties` van een verwerkingsverzoek staan als RDF-eigenschap op de knoop zelf | MOET | [[[#im-verwerkingsverzoek-klasse]]] |
+| 12 | Een verwerkingsverzoek in JSON is met een JSON-LD-context naar de Linked Data-weergave te vertalen | MOET | [[[#im-verwerkingsverzoek-klasse]]] |
 
 <div class="issue" title="Inbreng werksessie 6 oktober 2026">
 
