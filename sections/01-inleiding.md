@@ -1,12 +1,12 @@
 # Inleiding
 
-**Baseline.** [[ODRL]] 2.2 en [[ODRL-VIS]].
+**Baseline.** [[ODRL]] 2.2.
 
 ## Doel
 
 ODRL (Open Digital Rights Language) biedt een gestandaardiseerde, machine-leesbare taal voor het eenduidig beschrijven van rechten, beperkingen en verplichtingen met betrekking tot digitale content, gegevens en services.
 
-ODRL-AP-NL definieert een applicatieprofiel op ODRL waarmee gegevensaanbieders en -afnemers toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van overheidstaken eenduidig kunnen omschrijven en beschikbaar maken.
+ODRL-AP-NL definieert een applicatieprofiel op ODRL waarmee gegevensaanbieders en -afnemers toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van overheidstaken en het werken aan maatschappelijke opgaven eenduidig kunnen omschrijven en beschikbaar maken.
 
 <div class="note" title="Placeholder">
 Relatie met 'gewone' ODRL profielen expliciet maken. We zeggen nu applicatieprofiel omdat we expliciet niet een overheidsdomein definieren. (Maar suggereren wel hoe je dat zou moeten willen doen)
@@ -20,24 +20,56 @@ Relatie met 'gewone' ODRL profielen expliciet maken. We zeggen nu applicatieprof
 
 Nederlandse overheden (Rijk, provincies, gemeenten en waterschappen) en instellingen uit de (semi-)publieke sector.
 
-## Scope ("minimaal")
+## Scope
 
-toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van overheidstaken
-- richtlijnen en vocabulaires voor het uitdrukken van typische 'overheids' use cases:
-  - medewerker in organisatie en afdeling
-  - doelbinding
-  - juridisch brede doelgroepen (alle burgers met atrributen X en Y)
-- relatie met andere modellen
-  - integratie met DCAT-AP-NL (vraag Niels Hofmann tzt om verwijzing van DCAT-AP-NL naar ODRL-AP-NL)
-- aanbevelingen en vereisten voor specifiek modelleren van domeincontexten
+Het profiel gaat over toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van overheidstaken en het werken aan maatschappelijke opgaven.
 
-Buiten scope: 
- - specifiek modelleren van domeincontexten zelf
- - ODRL-beleid voor DQV-vereisten (beleid op datakwaliteit; geen toegangsbeleid voor gegevensverwerking)
+Gegevensverwerking heeft hier de brede betekenis die de AVG aan verwerking geeft. Raadplegen, verstrekken, combineren, archiveren en vernietigen vallen eronder, en ook een functie van een applicatie of een operatie van een API.
 
+Overheidstaken omvatten zowel de uitvoering van processen en dienstverlening als het beschikbaar maken van gegevens voor maatschappelijke opgaven, zoals analyse over meerdere datasets.
+
+ODRL-AP-NL is een applicatieprofiel en geen domeinprofiel in de zin van [[ODRL-PROFILE-BP]]. Het bevat eisen en aanbevelingen voor het gebruik van ODRL binnen deze scope, ook voor wie een domeinprofiel opstelt.
+
+Binnen scope:
+
+- richtlijnen en vocabulaires voor patronen in toegangsbeleid die overheidsbreed voorkomen;
+- de relatie met andere modellen, waaronder de integratie met [[DCAT-AP-NL]], zie [[[#ld-dcat-ap-nl]]];
+- aanbevelingen en eisen voor domeinprofielen.
+
+Buiten scope:
+
+- de domeinprofielen zelf;
+- de inhoud van het beleid;
+- beleid met een ander onderwerp dan gegevensverwerking:
+  - aanspraak op een overheidsvoorziening. Daarvoor kan [[CCCEV]] worden gebruikt;
+  - toegang tot fysieke objecten;
+  - normen voor datakwaliteit. Daarvoor kan [[DQV]] worden gebruikt.
+
+<div class="issue" title="Overheidsbrede patronen">
+Werklijst van patronen waarvoor het profiel richtlijnen geeft. De lijst hoort niet in de scopetekst en wordt later samengevat uit de toevoegingen in [[[#informatiemodel]]].
+
+- medewerker in organisatie en afdeling
+- doelbinding
+- juridisch brede doelgroepen (alle burgers met attributen X en Y)
+
+</div>
+
+<div class="issue" title="Processen en analytische gegevens">
+Beide zijn nu in scope: beleid voor de uitvoering van processen en dienstverlening, en beleid voor het beschikbaar maken van gegevens voor analyse. In het overleg van 20 november 2026 is de verwachting uitgesproken dat processen op termijn een eigen soort profiel vragen. Splitsen kan later. Vervalt een van beide, dan vraagt dat afstemming met de opdrachtgevers van de deelnemers.
+</div>
+
+<div class="issue" title="Integratie met DCAT-AP-NL">
+Niels Hoffmann te zijner tijd vragen om een verwijzing van DCAT-AP-NL naar ODRL-AP-NL.
+</div>
 
 <div class="issue" title="Dataspace Protocol">
-@Rens: Hoe zou eventueel DSP gebruik hier in het profiel terugkomen?
+@Rens: hoe komt gebruik van [[DSP]] in het profiel terug? Eerste bevindingen (20 november 2026), nog uit te werken:
+
+- In DSP begint de totstandkoming bij een aanbod op een dataset. Een afnemer reageert met een verzoek, de partijen onderhandelen en het resultaat is een overeenkomst. DSP gebruikt daarvoor `odrl:Offer` en `odrl:Agreement`. Bij toegangsbeleid met een wettelijke basis ligt de verhouding tussen de partijen vooraf vast en volgt het beleid uit de regelgeving.
+- Te beantwoorden: hoe een aanbod in de Nederlandse context tot stand komt, en of het uit regelgeving wordt afgeleid.
+- DSP legt de policy op een andere plaats in de catalogus dan DCAT-AP-NL, zie [[[#ld-dcat-ap-nl]]].
+- Onderhandeling met meerdere aanbieders is een mogelijke plaats voor de vraagstukken bij het combineren van bronnen.
+
 </div>
 
 ## Delta-principe
@@ -50,32 +82,30 @@ Tekst van de werkgroep. Hier komt hoe het profiel zich beperkt tot wat bovenop d
 
 *Niet normatief*
 
-Toegangsbeleid bestaat op meerdere niveaus. Dit profiel onderscheidt twee assen: het object waartoe toegang wordt verleend, en de stap in de totstandkoming van het beleid.
-
-### Het object van het beleid
+Toegangsbeleid bestaat op meerdere niveaus. Het niveau volgt uit het object waartoe toegang wordt verleend.
 
 | Niveau | Object | Vraag die het beleid beantwoordt | Voorbeeld |
 |---|---|---|---|
-| Stelsel | een afsprakenstelsel of voorziening | onder welke voorwaarden treedt een organisatie toe | het afsprakenstelsel van het Federatief Datastelsel; de aansluitvoorwaarden uit het Logisch Ontwerp BRP |
 | Dataset | een dataset uit een catalogus [[DCAT-AP-NL]] | onder welke voorwaarden krijgt een afnemer de dataset, en welke beperkingen gelden voor het gebruik | de systematische verstrekking uit de BRP |
 | Informatiemodel | objecttypen, attributen en relaties binnen de dataset | wat mag een afnemer binnen de dataset | de gegevens in de bijlagen van een autorisatiebesluit |
-| Applicatie | een API, met operaties en velden | welke gebruiker krijgt in welke context welke operatie en welke velden | het beleid dat een Policy Decision Point uitvoert, zie [[[#im-technisch-beleid]]] |
+| Applicatie | een API of gebruikersinterface, met operaties en velden | welke gebruiker krijgt in welke context welke operatie en welke velden | het beleid dat een Policy Decision Point uitvoert, zie [[[#im-technisch-beleid]]] |
 
 Het informatiemodelniveau beschrijft de gegevens los van de techniek. Het applicatieniveau beschrijft de technische toegang. Dat niveau kan zich herhalen: in een keten heeft elke schakel eigen applicatiebeleid.
 
-### De stap in de totstandkoming
+Op elk niveau kan beleid een aanbod, een verzoek of een overeenkomst zijn, zie [[[#im-totstandkoming]]].
 
-Op elk niveau kan beleid drie stappen doorlopen: een aanbod (`odrl:Offer`), een verzoek (`odrl:Request`) en een overeenkomst (`odrl:Agreement`), zie [[[#im-beleidsrelaties]]]. Een aanbod stelt de voorwaarden voor iedere afnemer. Een overeenkomst legt vast wat voor één afnemer geldt.
+<div class="issue" title="Stelselniveau">
+Het niveau stelsel (de voorwaarden waaronder een organisatie toetreedt tot een afsprakenstelsel) is op 20 november 2026 uit de tabel gehaald en staat open. @Niels en @Rens werken een voorstel uit.
 
-| Niveau | Aanbod | Overeenkomst |
-|---|---|---|
-| Stelsel | de toetredingsvoorwaarden | de toetreding van één organisatie |
-| Dataset | de voorwaarden waaronder de dataset wordt verstrekt | de verstrekking aan één afnemer, met haar beperkingen |
-| Informatiemodel | de gegevens die verstrekt kunnen worden | de gegevens die één afnemer krijgt |
-| Applicatie | de operaties en velden die een API biedt | de toegang van één applicatie of gebruiker |
+- Toetreden tot een stelsel is een lidmaatschap en geen gegevensverwerking. Daarmee valt het buiten de scope zoals die nu is verwoord.
+- Een stelsel is ruimer dan één voorziening of dataset. Meerdere voorzieningen kunnen onder het beleid van één stelsel vallen. Bij de BRP vallen stelsel en dataset samen.
+- Onderscheid uit het overleg: de plicht om de afspraken van het stelsel na te leven hoort in het toegangsbeleid, bijvoorbeeld als verplichting op de dataset die naar die afspraken verwijst. Het proces van toetreden is organisatorisch.
+- Voor opname pleit dat het profiel dan alle niveaus dekt. Komt het niveau terug, dan beschrijft het profiel wat er op dat niveau wordt vastgelegd.
 
-<div class="issue" title="Eén as of twee">
-Te bespreken: of aanbod en overeenkomst een eigen as zijn, zoals hier, of treden in dezelfde hiërarchie (aanbod op de dataset boven overeenkomst op de dataset). Beleid op stelselniveau is in de praktijk vrijwel altijd een aanbod.
+</div>
+
+<div class="issue" title="Naam en afbakening van het applicatieniveau">
+Te bespreken: de naam van het niveau en of het zowel een API als een gebruikersinterface omvat. Beleid op dit niveau autoriseert op functies of operaties. Welke gegevens daaruit komen, staat daarmee nog niet vast.
 </div>
 
 <div class="issue" title="Relatie tussen de niveaus">

@@ -16,3 +16,7 @@ Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op Permission, Pr
 - Technische/organisatorische realisatie (voorbereid)
 
 </div>
+
+<div class="issue" title="Samengestelde gegevensvragen">
+Uit het overleg van 20 november 2026. Het profiel doet geen uitspraken over het combineren van bronnen, zoals het beleid op afgeleide datasets en het mozaïekeffect. Beperkingen daarop kunnen wel als verplichting of verbod in beleid staan. Te bespreken: of het profiel daarvoor een patroon beschrijft.
+</div>

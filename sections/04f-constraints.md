@@ -19,6 +19,10 @@ De leftOperands die het profiel erkent, staan in [[[#reg-leftoperands]]].
 
 </div>
 
+<div class="issue" title="Locatiegebonden voorwaarden">
+Inbreng van Niels (18 november 2026). Voor de Green Deal Data Space zijn location policies uitgewerkt als aanvulling op de policies van [[DSP]]. Zij maken toegang afhankelijk van locatie en detailniveau: een afnemer ziet een deel van het gebied wel en een deel niet, of een deel gedetailleerd en een deel geaggregeerd. Niels heeft ze vastgelegd als OGC Building Block. Te bespreken: of het profiel hiervoor leftOperands erkent.
+</div>
+
 ## Toets tegen technisch beleid {#im-technisch-beleid}
 
 Een constraint met de operator `apnl:conformsToPolicy` koppelt een regel aan het technische beleid dat haar afdwingt. De toets zelf is de beoordeling van een verwerkingsverzoek volgens [[AUTHZEN-NLGOV]].
@@ -38,7 +42,7 @@ Voor een constraint met deze operator geldt:
 
 De constraint staat naast de andere voorwaarden van de regel, op dezelfde plaats: als `odrl:constraint` op de regel of als `odrl:refinement` op de handeling. Zij is de voorwaarde die een Policy Decision Point technisch uitvoert; de andere voorwaarden beschrijven de norm.
 
-Het is AANBEVOLEN om de constraint te typeren als `dpv:TechnicalMeasure` uit [[DPV]] en met `prov:wasDerivedFrom` te laten verwijzen naar de voorwaarden van dezelfde regel die het technische beleid afdwingt, volgens [[ODRL-VIS]] §7. Een voorwaarde waarnaar geen technische constraint verwijst, wordt niet technisch afgedwongen.
+Het is AANBEVOLEN om de constraint te typeren als `dpv:TechnicalMeasure` uit [[DPV]] en met `prov:wasDerivedFrom` te laten verwijzen naar de voorwaarden van dezelfde regel die het technische beleid afdwingt. Een voorwaarde waarnaar geen technische constraint verwijst, wordt niet technisch afgedwongen.
 
 Een voorwaarde MAG als `dpv:OrganisationalMeasure` worden getypeerd. Dat legt vast dat zij door organisatorisch beleid wordt ingevuld en niet, of nog niet, door technisch beleid.
 

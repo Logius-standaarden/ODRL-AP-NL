@@ -1,6 +1,8 @@
-ODRL-AP-NL is het applicatieprofiel op [[ODRL]] 2.2 voor het beschrijven en
-publiceren van toegangsbeleid binnen de Nederlandse overheid, opgesteld in de
-werkgroep Federatieve Toegangsverlening (FTV). Het profiel beschrijft alleen
-wat bovenop ODRL 2.2 en de ODRL Visualisation Note [[ODRL-VIS]] komt
-(delta-principe). Deze versie is een skelet na de werksessie van 6 oktober
-2026. De hoofdstructuur volgt die sessie; de werkgroep vult de secties.
+ODRL-AP-NL is het Nederlandse applicatieprofiel op [[ODRL]] 2.2 voor
+toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van overheidstaken
+en het werken aan maatschappelijke opgaven. Het bevat eisen en aanbevelingen
+waarmee aanbieders en afnemers van gegevens dat beleid eenduidig beschrijven en
+publiceren. Het profiel beschrijft alleen wat het toevoegt aan ODRL 2.2.
+
+Dit is een werkversie van de werkgroep Federatieve Toegangsverlening (FTV).
+Delen van de tekst zijn nog niet ingevuld of staan als open punt gemarkeerd.

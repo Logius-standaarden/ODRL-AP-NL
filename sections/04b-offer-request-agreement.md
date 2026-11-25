@@ -18,15 +18,35 @@ Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op Offer, Request
 
 </div>
 
+## Aanbod, verzoek en overeenkomst per niveau {#im-totstandkoming}
+
+Op elk niveau uit [[[#niveaus]]] kan beleid drie stappen doorlopen: een aanbod (`odrl:Offer`), een verzoek (`odrl:Request`) en een overeenkomst (`odrl:Agreement`). Een aanbod stelt de voorwaarden voor iedere afnemer. Een overeenkomst legt vast wat voor één afnemer geldt.
+
+| Niveau | Aanbod | Overeenkomst |
+|---|---|---|
+| Dataset | de voorwaarden waaronder de dataset wordt verstrekt | de verstrekking aan één afnemer, met haar beperkingen |
+| Informatiemodel | de gegevens die verstrekt kunnen worden | de gegevens die één afnemer krijgt |
+| Applicatie | de operaties en velden die een API biedt | de toegang van één applicatie of gebruiker |
+
+<div class="issue" title="Betekenis van Request">
+[[ODRL-VOCAB]] definieert een Request als 'A Policy that proposes a Rule over an Asset from an assignee'. Het profiel gebruikt een Request als verzoek om een overeenkomst op een aanbod. @Rens gaat na of dat gebruik binnen de definitie en de eisen van ODRL-VOCAB valt, en hoe het aansluit op [[DSP]]. De eerste inschatting in het overleg van 20 november 2026 is dat het past.
+
+Past het niet, dan kiest de werkgroep tussen twee mogelijkheden: het profiel gebruikt `odrl:Request` niet, of het legt de afwijkende betekenis uitdrukkelijk vast.
+</div>
+
+<div class="issue" title="Overname van regels uit het aanbod">
+Voorstel: een overeenkomst verwijst naar de regels van het aanbod met dezelfde IRI's en schrijft ze niet opnieuw uit. Een viewer kan ze dan tonen als overgenomen uit het aanbod. Nog uit te werken.
+</div>
+
 ## Relaties tussen Offer, Request en Agreement {#im-beleidsrelaties}
 
-De relatie tussen een aanbod, een verzoek en een overeenkomst is een `prov:wasDerivedFrom` tussen de policies, volgens [[ODRL-VIS]] §4. De beleidssoorten aan beide kanten bepalen de betekenis.
+De relatie tussen een aanbod, een verzoek en een overeenkomst is een `prov:wasDerivedFrom` tussen de policies. De beleidssoorten aan beide kanten bepalen de betekenis.
 
-| Van | Naar | Betekenis |
-|---|---|---|
-| `odrl:Request` | `odrl:Offer` | het verzoek vraagt om het aanbod |
-| `odrl:Agreement` | `odrl:Offer` | de overeenkomst aanvaardt het aanbod |
-| `odrl:Agreement` | `odrl:Request` | de overeenkomst beantwoordt het verzoek |
+| Van | Naar | Betekenis | Kandidaat voor een eigen eigenschap |
+|---|---|---|---|
+| `odrl:Request` | `odrl:Offer` | het verzoek vraagt om het aanbod | `apnl:verzoektOm` |
+| `odrl:Agreement` | `odrl:Offer` | de overeenkomst aanvaardt het aanbod | `apnl:aanvaardt` |
+| `odrl:Agreement` | `odrl:Request` | de overeenkomst beantwoordt het verzoek | `apnl:beantwoordt` |
 
 Een `odrl:Request` op een aanbod MOET met `prov:wasDerivedFrom` naar die `odrl:Offer` verwijzen. Een `odrl:Agreement` MOET met `prov:wasDerivedFrom` verwijzen naar de `odrl:Offer` die zij aanvaardt en, als er een verzoek aan voorafging, naar die `odrl:Request`.
 
@@ -48,6 +68,16 @@ ex:overeenkomst a odrl:Agreement ;
 
 </aside>
 
-<div class="issue" title="Eigen eigenschappen voor de relaties">
-[[ODRL-VIS]] beveelt voor ODRL 3 eigen eigenschappen voor deze relaties aan. Te bespreken: of het profiel bij `prov:wasDerivedFrom` blijft tot ODRL 3 ze definieert.
+<div class="issue" title="Keuze van de eigenschap">
+Over deze paragraaf is geen consensus (overleg van 20 november 2026). De eisen hierboven zijn een voorstel.
+
+Het bezwaar is dat `prov:wasDerivedFrom` de ene policy voorstelt als een bewerking van de andere. Voor een overeenkomst die het aanbod overneemt is dat verdedigbaar. Voor een verzoek op een aanbod is het dat minder. Voor `prov:wasDerivedFrom` pleit dat het profiel een bestaande term hergebruikt en dat [[ODRL-VIS]] dezelfde keuze maakt. ODRL-VIS beveelt voor ODRL 3 eigen eigenschappen aan.
+
+Mogelijkheden:
+
+1. `prov:wasDerivedFrom` voor de drie relaties, tot ODRL 3 eigen eigenschappen definieert.
+2. `prov:wasDerivedFrom` alleen van overeenkomst naar aanbod, en eigen eigenschappen voor de andere twee.
+3. Eigen eigenschappen voor de drie relaties, zoals in de laatste kolom van de tabel. De namen zijn werknamen. De keuze tussen Nederlandse en Engelse namen staat open.
+
+Toets voor de keuze: nagaan of Offer, Request en Agreement als `prov:Entity` te lezen zijn en of de relatie dan past. [[PROV-O]] rekent tot afleiding ook 'the construction of a new entity based on a pre-existing entity'. De uitkomst hangt samen met het issue over de betekenis van Request in [[[#im-totstandkoming]]].
 </div>

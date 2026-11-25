@@ -29,7 +29,7 @@ Tekst van de werkgroep. Hier komt de voorkeursladder voor elke term die het prof
 
 </div>
 
-## Integratie in DCAT-AP-NL
+## Integratie in DCAT-AP-NL {#ld-dcat-ap-nl}
 
 <div class="note" title="Placeholder">
 Tekst van de werkgroep. Hier komt de verwijzing vanuit een DCAT-AP-NL-record naar de policyset (het makkelijke deel) en hoe de verwezen beleidsdata bij harvesting wordt meegenomen (het moeilijke deel).
@@ -45,6 +45,26 @@ Tekst van de werkgroep. Hier komt de verwijzing vanuit een DCAT-AP-NL-record naa
 - Vindbaarheid van beleid: Koppeling vanuit DCAT-AP-NL-record? (bij 4.5 Assets, voorbereid)
 - DCAT-AP-NL: omschrijven hoe DCAT het beleid ook fysiek kan vinden? hasPolicy toevoegen op DataService? (voorbereid)
 
+</div>
+
+<div class="issue" title="Plaats van odrl:hasPolicy">
+[[DCAT-AP-NL]] 3.0 kent `odrl:hasPolicy` alleen op de distributie (paragraaf 4.2.12): optioneel en ten hoogste één. Twee wensen wijken daarvan af.
+
+- [[DSP]] verplicht een policy op de dataset en staat haar toe op de distributie (bevinding van Rens, 20 november 2026). Beleid op de dataset is daar het algemene beleid. Beleid op de distributie bevat de gebruiksvoorwaarden voor één vorm van ontsluiting.
+- Het Federatief Datastelsel wil de policy ook op de dataservice.
+
+Actie: Michiel dient een wijzigingsverzoek in via de issuelijst van DCAT-AP-NL op GitHub.
+</div>
+
+<div class="issue" title="Vindbaarheid en ontsluiting van beleid">
+Open is waar gepubliceerd beleid staat en hoe een harvester het ophaalt. Uit het overleg van 18 november 2026:
+
+- Kandidaten voor de plaats zijn data.overheid.nl, op voorwaarde dat de werkgroep een viewer levert, en de catalogus van het Federatief Datastelsel.
+- OGC API Records is een kandidaat voor het koppelvlak. Een record hoeft geen geografische weergave te hebben en kan dus een policy beschrijven. Niels heeft dit nog niet onderzocht.
+- De blueprint van het Data Spaces Support Centre kent meerdere patronen, waaronder een centrale catalogus en een federatieve catalogus die de bronnen harvest. Tussen de Nederlandse datastelsels is hierover nog niets afgesproken.
+- Te bespreken: of dit onderwerp in het profiel hoort of in de afspraken van een stelsel. Het model en de voorzieningen eromheen zijn twee niveaus.
+
+Met Wessel bespreken hoe de harvesters van data.overheid.nl werken.
 </div>
 
 ## Nederlandse standaarden
@@ -89,7 +109,7 @@ Tekst van de werkgroep. Hier komt de aansluiting op de Europese vocabulaires en 
 Tekst van de werkgroep. Hier komt welke W3C- en andere internationale vocabulaires het profiel hergebruikt.
 </div>
 
-**Baseline.** Vocabulaires die [[ODRL]] 2.2 en [[ODRL-VIS]] al hergebruiken: rdf, rdfs, xsd (fundament en datatypes), dct en skos (metadata en termdefinities: `dct:title`, `dct:creator`, `dct:issued`, `dct:modified`, `dct:replaces`, `dct:isReplacedBy`, `skos:definition`, `skos:note`), vcard en foaf (partijen en typen); daarnaast de W3C-vocabulaires org (`org:Role`) en prov ([[PROV-O]]).
+**Baseline.** Vocabulaires die [[ODRL]] 2.2 al hergebruikt: rdf, rdfs, xsd (fundament en datatypes), dct en skos (metadata en termdefinities: `dct:title`, `dct:creator`, `dct:issued`, `dct:modified`, `dct:replaces`, `dct:isReplacedBy`, `skos:definition`, `skos:note`), vcard en foaf (partijen en typen); daarnaast de W3C-vocabulaires org (`org:Role`) en prov ([[PROV-O]]).
 
 <div class="issue" title="Inbreng werksessie 6 oktober 2026">
 

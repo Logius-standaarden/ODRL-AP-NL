@@ -4,7 +4,7 @@
 Tekst van de werkgroep. Hier komt hoe het profiel zich verhoudt tot de Visualisation Note, AuthZEN en ODRL 3.
 </div>
 
-**Baseline.** [[ODRL-VIS]]; [[AUTHZEN-NLGOV]].
+**Baseline.** [[AUTHZEN-NLGOV]].
 
 <div class="issue" title="Inbreng werksessie 6 oktober 2026">
 
