@@ -14,6 +14,22 @@ Tekst van de werkgroep. Hier komt hoe het profiel wordt opgenomen in het bredere
 
 </div>
 
+## Ontologie en namespace {#ld-ontologie}
+
+<div class="note" title="Placeholder">
+Tekst van de werkgroep. Hier komen de ontologie met de eigen termen van het profiel, de namespace waarin die wordt gepubliceerd en het URI-patroon.
+</div>
+
+<div class="issue" title="Ontologie">
+Het profiel definieert eigen termen, zoals `apnl:conformsToPolicy` en `apnl:Verwerkingsverzoek`, en krijgt daarom een ontologie (werkgroep van 24 november 2026). Te bespreken: het voorvoegsel, `apnl:` of `odrl-ap-nl:`.
+</div>
+
+<div class="issue" title="Namespace en URI-patroon">
+De namespace `https://standaarden.overheid.nl/odrl-ap-nl/` is een werkversie. Voorstel van @Rob (overleg van 25 november 2026): publiceren onder `https://identifier.overheid.nl/`, met een eigen pad voor ODRL. Logius beheert dat domein en leidt verzoeken door tot en met dat pad. De beheerder van het profiel bouwt zelf de resolver voor alles daarachter. @Rob stemt het voorstel af binnen Logius.
+
+Het URI-patroon volgt uit de klassen die het profiel hanteert. Te bespreken: of het patroon aansluit op wat andere overheidsprojecten hanteren.
+</div>
+
 ## Eigenaarschap van vocabulaires en waardelijsten
 
 <div class="note" title="Placeholder">
@@ -53,7 +69,7 @@ Tekst van de werkgroep. Hier komt de verwijzing vanuit een DCAT-AP-NL-record naa
 - [[DSP]] verplicht een policy op de dataset en staat haar toe op de distributie (bevinding van Rens, 20 november 2026). Beleid op de dataset is daar het algemene beleid. Beleid op de distributie bevat de gebruiksvoorwaarden voor één vorm van ontsluiting.
 - Het Federatief Datastelsel wil de policy ook op de dataservice.
 
-Actie: Michiel dient een wijzigingsverzoek in via de issuelijst van DCAT-AP-NL op GitHub.
+Stand: de uitbreiding van `odrl:hasPolicy` naar dataset en dataservice is internationaal bij DCAT aangevraagd. DCAT-AP-NL volgt de uitkomst.
 </div>
 
 <div class="issue" title="Vindbaarheid en ontsluiting van beleid">
@@ -80,6 +96,10 @@ Tekst van de werkgroep. Hier komt welke Nederlandse standaarden en vocabulaires 
 - CPRMV (regels.overheid.nl, ext. op CPSV-AP) (voorbereid)
 - AuthZEN: `apnl:conformsToPolicy` operator definieren (bij 4.6 Constraints en refinements, voorbereid)
 
+</div>
+
+<div class="issue" title="Register van verwerkingsactiviteiten en logboek dataverwerkingen">
+Uit de werkgroep van 24 november 2026. Het register van verwerkingsactiviteiten beschrijft verwerkingen op het niveau van de activiteit. Toegangsbeleid in ODRL zit daar vaak boven. Het logboek dataverwerkingen verwijst per verwerking naar zo'n activiteit. Te bespreken: of het profiel beschrijft hoe een regel naar een verwerkingsactiviteit verwijst, zodat beleid, register en logboek op elkaar aansluiten.
 </div>
 
 ### TOOI

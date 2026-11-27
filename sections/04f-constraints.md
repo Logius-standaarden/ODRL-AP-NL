@@ -27,7 +27,7 @@ Inbreng van Niels (18 november 2026). Voor de Green Deal Data Space zijn locatio
 
 Een constraint met de operator `apnl:conformsToPolicy` koppelt een regel aan het technische beleid dat haar afdwingt. De toets zelf is de beoordeling van een verwerkingsverzoek volgens [[AUTHZEN-NLGOV]].
 
-Het voorvoegsel `apnl:` staat voor `https://standaarden.overheid.nl/odrl-ap-nl/`.
+Het voorvoegsel `apnl:` staat voor `https://standaarden.overheid.nl/odrl-ap-nl/`. De namespace is een werkversie, zie [[[#ld-ontologie]]].
 
 ### Operator `apnl:conformsToPolicy` {#im-conformstopolicy}
 

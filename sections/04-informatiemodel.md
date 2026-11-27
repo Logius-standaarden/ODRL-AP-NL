@@ -12,6 +12,10 @@ Tekst van de werkgroep. Hier komt de opbouw van de Nederlandse toevoegingen per 
 
 </div>
 
+<div class="issue" title="Klassenbeschrijvingen">
+@Rob schrijft per ODRL-klasse die het profiel hanteert een beschrijving (overleg van 25 november 2026). Welke eigenschappen verplicht of optioneel zijn, volgt daarna.
+</div>
+
 <section id="im-policy" data-include="sections/04a-policy.md" data-include-format="markdown"></section>
 <section id="im-offer-request-agreement" data-include="sections/04b-offer-request-agreement.md" data-include-format="markdown"></section>
 <section id="im-partijen" data-include="sections/04c-partijen.md" data-include-format="markdown"></section>

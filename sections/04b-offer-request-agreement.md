@@ -26,7 +26,7 @@ Op elk niveau uit [[[#niveaus]]] kan beleid drie stappen doorlopen: een aanbod (
 |---|---|---|
 | Dataset | de voorwaarden waaronder de dataset wordt verstrekt | de verstrekking aan één afnemer, met haar beperkingen |
 | Informatiemodel | de gegevens die verstrekt kunnen worden | de gegevens die één afnemer krijgt |
-| Applicatie | de operaties en velden die een API biedt | de toegang van één applicatie of gebruiker |
+| Applicatie | de operaties en velden die een API of gebruikersinterface biedt | de toegang van één applicatie of gebruiker |
 
 <div class="issue" title="Betekenis van Request">
 [[ODRL-VOCAB]] definieert een Request als 'A Policy that proposes a Rule over an Asset from an assignee'. Het profiel gebruikt een Request als verzoek om een overeenkomst op een aanbod. @Rens gaat na of dat gebruik binnen de definitie en de eisen van ODRL-VOCAB valt, en hoe het aansluit op [[DSP]]. De eerste inschatting in het overleg van 20 november 2026 is dat het past.
@@ -72,6 +72,8 @@ ex:overeenkomst a odrl:Agreement ;
 Over deze paragraaf is geen consensus (overleg van 20 november 2026). De eisen hierboven zijn een voorstel.
 
 Het bezwaar is dat `prov:wasDerivedFrom` de ene policy voorstelt als een bewerking van de andere. Voor een overeenkomst die het aanbod overneemt is dat verdedigbaar. Voor een verzoek op een aanbod is het dat minder. Voor `prov:wasDerivedFrom` pleit dat het profiel een bestaande term hergebruikt en dat [[ODRL-VIS]] dezelfde keuze maakt. ODRL-VIS beveelt voor ODRL 3 eigen eigenschappen aan.
+
+Criterium uit de werkgroep van 24 november 2026: een bestaande term met een ruimere betekenis is bruikbaar, een term waarvan de betekenis maar deels overlapt niet.
 
 Mogelijkheden:
 

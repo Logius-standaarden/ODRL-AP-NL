@@ -22,6 +22,8 @@ Tekst van de werkgroep. Hier komt wanneer een policy of implementatie conform OD
 | 10 | Een voorwaarde die organisatorisch wordt ingevuld is getypeerd als `dpv:OrganisationalMeasure` | MAG | [[[#im-conformstopolicy]]] |
 | 11 | Eigenschappen uit `properties` van een verwerkingsverzoek staan als RDF-eigenschap op de knoop zelf | MOET | [[[#im-verwerkingsverzoek-klasse]]] |
 | 12 | Een verwerkingsverzoek in JSON is met een JSON-LD-context naar de Linked Data-weergave te vertalen | MOET | [[[#im-verwerkingsverzoek-klasse]]] |
+| 13 | Een policy heeft de beleidssoort `odrl:Set`, `odrl:Offer`, `odrl:Request` of `odrl:Agreement` | MOET | [[[#im-beleidssoorten]]] |
+| 14 | De beleidssoorten `odrl:Ticket`, `odrl:Assertion` en `odrl:Privacy` worden niet gebruikt | MAG NIET | [[[#im-beleidssoorten]]] |
 
 <div class="issue" title="Inbreng werksessie 6 oktober 2026">
 

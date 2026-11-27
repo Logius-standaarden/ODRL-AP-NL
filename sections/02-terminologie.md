@@ -16,8 +16,8 @@ beschreven in [[rfc2119]].
 | doelgroep | `odrl:PartyCollection` | ODRL 2.2 | [[[#im-partijen]]] |
 | … | … | … | … |
 
-<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+<div class="issue" title="Policy, set en regel">
+Uit de werkgroep van 24 november 2026. De termen policy, beleid, beleidsset en regel lopen door elkaar. In een organisatie wordt 'policy' als 'beleid' gelezen, terwijl een `odrl:Set` alleen een groepering van regels is. Dezelfde regel kan onder een set per bron (een wet, een convenant) en onder een set per dataset hangen.
 
-- Terminologie mét de brugtabel (voorbereid)
-
+Op te nemen: de Nederlandse termen voor `odrl:Policy`, `odrl:Set` en `odrl:Rule` in de brugtabel, en een schema dat laat zien hoe wet- en regelgeving, sets en regels samenhangen. Voorstel voor de termen: een set is een regelset en geen beleidsset.
 </div>

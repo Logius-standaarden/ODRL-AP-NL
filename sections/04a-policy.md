@@ -23,16 +23,25 @@ Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op odrl:Policy.
 
 </div>
 
+<div class="issue" title="Verwijzen naar wetgeving">
+Voorstel uit het overleg van 25 november 2026.
+
+- Het profiel verwijst naar wetgeving als `eli:LegalResource` uit [[ELI]], zoals [[CPSV-AP]] en [[DCAT-AP-NL]] dat doen.
+- ELI is in Nederland nog niet geïmplementeerd. De realisatie wordt verwacht vanaf het tweede kwartaal van 2027. Tot die tijd bestaan er geen ELI-identifiers om naar te verwijzen.
+- Tussenoplossing: een link naar de bepaling op wetten.overheid.nl volgens Juriconnect, opgenomen als gewone link zonder semantische betekenis. Het profiel documenteert uitdrukkelijk dat dit een tussenoplossing is.
+
+Nog uit te werken: de eigenschap waarmee een policy of regel naar de `eli:LegalResource` verwijst, en de eigenschap voor de tussenoplossing.
+</div>
+
 ## Beleidssoorten {#im-beleidssoorten}
 
-Het profiel gebruikt vier beleidssoorten: `odrl:Set`, `odrl:Offer`, `odrl:Request` en `odrl:Agreement`.
+Een policy MOET een van deze beleidssoorten hebben: `odrl:Set`, `odrl:Offer`, `odrl:Request` of `odrl:Agreement`.
 
-De beleidssoorten `odrl:Ticket`, `odrl:Assertion` en `odrl:Privacy` uit [[ODRL-VOCAB]] gebruikt het profiel niet.
+De beleidssoorten `odrl:Ticket`, `odrl:Assertion` en `odrl:Privacy` uit [[ODRL-VOCAB]] MOGEN NIET worden gebruikt.
 
 <div class="issue" title="Niet-gebruikte beleidssoorten">
 Voorstel uit het overleg van 20 november 2026, zonder bezwaar. Voor zover bekend gebruikt ook [[DSP]] deze beleidssoorten niet.
 
 - Een `odrl:Ticket` past bij een toegangsbewijs aan toonder, zoals het bewijs waarmee een vervoerder een zending ophaalt. De werkgroep heropent de keuze als er een voorbeeld uit de overheidspraktijk is.
-- Te bespreken: of het profiel de drie beleidssoorten verbiedt of alleen niet beschrijft.
 
 </div>
