@@ -28,11 +28,9 @@ Op elk niveau uit [[[#niveaus]]] kan beleid drie stappen doorlopen: een aanbod (
 | Informatiemodel | de gegevens die verstrekt kunnen worden | de gegevens die één afnemer krijgt |
 | Applicatie | de operaties en velden die een API of gebruikersinterface biedt | de toegang van één applicatie of gebruiker |
 
-<div class="issue" title="Betekenis van Request">
-[[ODRL-VOCAB]] definieert een Request als 'A Policy that proposes a Rule over an Asset from an assignee'. Het profiel gebruikt een Request als verzoek om een overeenkomst op een aanbod. @Rens gaat na of dat gebruik binnen de definitie en de eisen van ODRL-VOCAB valt, en hoe het aansluit op [[DSP]]. De eerste inschatting in het overleg van 20 november 2026 is dat het past.
+Een verzoek is een `odrl:Request` in de betekenis van [[ODRL-VOCAB]]: 'A Policy that proposes a Rule over an Asset from an assignee'. De afnemer is de assignee en MOET in het verzoek staan. De aanbieder MAG als assigner in het verzoek staan.
 
-Past het niet, dan kiest de werkgroep tussen twee mogelijkheden: het profiel gebruikt `odrl:Request` niet, of het legt de afwijkende betekenis uitdrukkelijk vast.
-</div>
+Offer, Request en Agreement zijn in ODRL disjuncte klassen. Elke stap is daarom een eigen policy met een eigen `uid`. De relaties tussen de stappen staan in [[[#im-beleidsrelaties]]]. De aansluiting op [[DSP]] staat in [[[#im-dsp]]].
 
 <div class="issue" title="Overname van regels uit het aanbod">
 Voorstel: een overeenkomst verwijst naar de regels van het aanbod met dezelfde IRI's en schrijft ze niet opnieuw uit. Een viewer kan ze dan tonen als overgenomen uit het aanbod. Nog uit te werken.
@@ -82,4 +80,32 @@ Mogelijkheden:
 3. Eigen eigenschappen voor de drie relaties, zoals in de laatste kolom van de tabel. De namen zijn werknamen. De keuze tussen Nederlandse en Engelse namen staat open.
 
 Toets voor de keuze: nagaan of Offer, Request en Agreement als `prov:Entity` te lezen zijn en of de relatie dan past. [[PROV-O]] rekent tot afleiding ook 'the construction of a new entity based on a pre-existing entity'. De uitkomst hangt samen met het issue over de betekenis van Request in [[[#im-totstandkoming]]].
+</div>
+
+## Aansluiting op het Dataspace Protocol {#im-dsp}
+
+*Niet normatief*
+
+[[DSP]] beschrijft hoe een aanbieder en een afnemer in een dataspace tot een overeenkomst komen. DSP legt de berichten en de toestanden van de onderhandeling vast. Dit profiel legt de inhoud van het beleid vast en de relaties tussen aanbod, verzoek en overeenkomst.
+
+| Stap | Dit profiel | DSP |
+|---|---|---|
+| Aanbod | `odrl:Offer` | `odrl:Offer` bij een dataset in de catalogus |
+| Verzoek | `odrl:Request` | de eigenschap `offer` in het ContractRequestMessage |
+| Overeenkomst | `odrl:Agreement` | `odrl:Agreement` in het ContractAgreementMessage |
+
+**Aanbod.** DSP verplicht een aanbod bij elke dataset in de catalogus en staat een aanbod bij een distributie toe. Voor de verhouding tot DCAT-AP-NL, zie [[[#ld-dcat-ap-nl]]].
+
+**Verzoek.** In DSP stuurt de afnemer een verzoek met een eigenschap `offer`, die een `@id` moet hebben. Dat `@id` verwijst in de regel naar een aanbod in de catalogus. De tekst van DSP noemt geen klasse voor het verzoek. Het voorbeeld en het schema typeren het als `odrl:Offer`. ODRL definieert een aanbod als voorstel van de assigner en een verzoek als voorstel van de assignee. Dit profiel beschrijft het voorstel van de afnemer daarom als `odrl:Request`.
+
+**Onderhandeling.** Beide partijen kunnen een tegenvoorstel doen, tot de afnemer het laatste aanbod aanvaardt of de aanbieder een overeenkomst stuurt. DSP legt niet vast wanneer een verzoek bij een aanbod past. Die beoordeling laat DSP aan de implementaties over.
+
+**Overeenkomst.** Een overeenkomst in DSP heeft een tijdstempel, een assigner, een assignee en een target, en hoort bij precies één dataset. DSP vereist geen verwijzing van de overeenkomst naar het aanbod of het verzoek. Dit profiel legt die herkomst vast met `prov:wasDerivedFrom`, zie [[[#im-beleidsrelaties]]].
+
+<div class="issue" title="Versie van DSP">
+Deze paragraaf is gebaseerd op DSP 2024-1. Na te gaan in DSP 2025-1: of het verzoek van de afnemer daar een eigen type heeft, en hoe een `odrl:Request` daarop wordt afgebeeld.
+</div>
+
+<div class="issue" title="Wanneer past een verzoek bij een aanbod">
+Te bespreken: of het profiel vastlegt wanneer een verzoek bij een aanbod past, zodat een aanbieder een verzoek automatisch kan aanvaarden. Uitgangspunt kan zijn dat een verzoek niet meer vraagt dan het aanbod toestaat en niets raakt wat het aanbod verbiedt. Eerder werk: DUODRL (Pandit en Esteves, 2024) en de vergelijkingssemantiek van Salas e.a. (2025).
 </div>

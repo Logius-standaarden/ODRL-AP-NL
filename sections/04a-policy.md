@@ -60,6 +60,8 @@ b:beleid dpv:hasLegalBasis b:grondslag-wgs-art8 .
 
 Een policy MOET een van deze beleidssoorten hebben: `odrl:Set`, `odrl:Offer`, `odrl:Request` of `odrl:Agreement`.
 
+`odrl:Request` staat in de Common Vocabulary van [[ODRL-VOCAB]], die niet normatief is. [[ODRL]] staat toe dat een profiel beleidssoorten toevoegt. Dit profiel neemt `odrl:Request` op die manier normatief op.
+
 De beleidssoorten `odrl:Ticket`, `odrl:Assertion` en `odrl:Privacy` uit [[ODRL-VOCAB]] MOGEN NIET worden gebruikt.
 
 <div class="issue" title="Niet-gebruikte beleidssoorten">

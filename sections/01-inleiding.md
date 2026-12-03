@@ -59,10 +59,9 @@ Beide zijn nu in scope: beleid voor de uitvoering van processen en dienstverleni
 </div>
 
 <div class="issue" title="Dataspace Protocol">
-@Rens: hoe komt gebruik van [[DSP]] in het profiel terug? Eerste bevindingen (20 november 2026), nog uit te werken:
+De aansluiting op [[DSP]] staat in [[[#im-dsp]]]. Nog open:
 
-- In DSP begint de totstandkoming bij een aanbod op een dataset. Een afnemer reageert met een verzoek, de partijen onderhandelen en het resultaat is een overeenkomst. DSP gebruikt daarvoor `odrl:Offer` en `odrl:Agreement`. Bij toegangsbeleid met een wettelijke basis ligt de verhouding tussen de partijen vooraf vast en volgt het beleid uit de regelgeving.
-- Te beantwoorden: hoe een aanbod in de Nederlandse context tot stand komt, en of het uit regelgeving wordt afgeleid.
+- Bij toegangsbeleid met een wettelijke basis ligt de verhouding tussen de partijen vooraf vast en volgt het beleid uit de regelgeving. Te beantwoorden: hoe een aanbod in de Nederlandse context tot stand komt, en of het uit regelgeving wordt afgeleid.
 - DSP legt de policy op een andere plaats in de catalogus dan DCAT-AP-NL, zie [[[#ld-dcat-ap-nl]]].
 - Onderhandeling met meerdere aanbieders is een mogelijke plaats voor de vraagstukken bij het combineren van bronnen.
 

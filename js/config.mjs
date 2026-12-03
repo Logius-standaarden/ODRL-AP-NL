@@ -21,6 +21,12 @@ loadRespecWithConfiguration({
         name: "Mark Westbroek",
         company: "Common Ground - VNG",
         companyURL: "https://www.commonground.nl"
+      },
+      {
+        name: "Rens Kievit",
+        mailto: "rens.kievit@rijksoverheid.nl",
+        company: "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+        companyURL: "https://www.rijksorganisatieodi.nl"
       }
     ],
   editors:
