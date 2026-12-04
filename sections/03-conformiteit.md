@@ -15,8 +15,8 @@ Tekst van de werkgroep. Hier komt wanneer een policy of implementatie conform OD
 | 3 | Een doelgroep wordt gemodelleerd als PartyCollection, niet als Party | AANBEVOLEN | [[[#im-partijen]]] |
 | 4 | Een PartyCollection voor een maatschappelijke doelgroep draagt met `dct:type` het begrip uit een beheerd register (TOOI) | MOET | [[[#im-partijen]]] |
 | 5 | Een PartyCollection is met `skos:exactMatch` of `skos:closeMatch` gekoppeld aan verwante begrippen, zoals de DPV-categorie | MAG | [[[#im-partijen]]] |
-| 6 | Een Request op een aanbod verwijst met `prov:wasDerivedFrom` naar de Offer (voorstel, geen consensus) | MOET | [[[#im-beleidsrelaties]]] |
-| 7 | Een Agreement verwijst met `prov:wasDerivedFrom` naar de Offer die zij aanvaardt en naar de Request die zij beantwoordt (voorstel, geen consensus) | MOET | [[[#im-beleidsrelaties]]] |
+| 6 | Een Request verwijst met `prov:wasDerivedFrom` naar ten minste één Offer waarop het is gebaseerd | MOET | [[[#im-beleidsrelaties]]] |
+| 7 | Een Agreement verwijst met `prov:wasDerivedFrom` naar de Offer die zij aanvaardt en naar de Request die zij beantwoordt | MOET | [[[#im-beleidsrelaties]]] |
 | 8 | Een constraint met `apnl:conformsToPolicy` heeft `apnl:verwerkingsverzoek` als leftOperand en een verwijzing naar technisch beleid als rightOperand | MOET | [[[#im-conformstopolicy]]] |
 | 9 | Een technische constraint is getypeerd als `dpv:TechnicalMeasure` en verwijst met `prov:wasDerivedFrom` naar de voorwaarden die zij afdwingt | AANBEVOLEN | [[[#im-conformstopolicy]]] |
 | 10 | Een voorwaarde die organisatorisch wordt ingevuld is getypeerd als `dpv:OrganisationalMeasure` | MAG | [[[#im-conformstopolicy]]] |
