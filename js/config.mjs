@@ -1,36 +1,5 @@
 import { loadRespecWithConfiguration } from "https://logius-standaarden.github.io/publicatie/respec/organisation-config.mjs";
 
-const GITHUB_PLACEHOLDER = "https://github.com/Logius-standaarden/odrl-ap-nl";
-const GITLAB_REPO = "https://gitlab.com/digilab.overheid.nl/ecosystem/ftv/odrl-ap-nl";
-const GITHUB_PAGES_PLACEHOLDER = "https://logius-standaarden.github.io/odrl-ap-nl/";
-const GITLAB_PAGES = "https://digilab.overheid.nl.gitlab.io/ecosystem/ftv/odrl-ap-nl/";
-const GITLAB_PATHS = {
-  "": "",
-  "issues": "/-/issues",
-  "issues/new/choose": "/-/issues/new",
-  "commits": "/-/commits/main",
-  "pulls": "/-/merge_requests",
-};
-
-// Zet de GitHub-placeholder om naar de GitLab-repo.
-function githubNaarGitlab(config, document, utils) {
-  for (const a of document.querySelectorAll("a[href]")) {
-    const href = a.getAttribute("href");
-    if (href.startsWith(GITHUB_PAGES_PLACEHOLDER)) {
-      a.href = GITLAB_PAGES + href.slice(GITHUB_PAGES_PLACEHOLDER.length);
-      a.textContent = a.textContent.replace(GITHUB_PAGES_PLACEHOLDER, GITLAB_PAGES);
-      continue;
-    }
-    if (!href.startsWith(GITHUB_PLACEHOLDER)) continue;
-    const pad = href.slice(GITHUB_PLACEHOLDER.length).replace(/^\/|\/$/g, "");
-    a.href = GITLAB_REPO + (GITLAB_PATHS[pad] ?? `/-/${pad}`);
-    a.textContent = a.textContent
-      .replace(/GitHub\s+Logius-standaarden\/odrl-ap-nl/, "GitLab digilab.overheid.nl/ecosystem/ftv/odrl-ap-nl")
-      .replace("Pull requests", "Merge requests");
-  }
-  utils.amendConfiguration({ github: GITLAB_REPO });
-}
-
 loadRespecWithConfiguration({
   specStatus: "WV",
   specType: "ST",
@@ -38,9 +7,9 @@ loadRespecWithConfiguration({
   shortName: "odrl-ap-nl",
   publishDate: "2026-10-27",
   publishVersion: "0.2.0",
-  // ReSpec accepteert alleen github.com; postProcess zet de links om naar GitLab.
-  // De placeholder is de toekomstige Logius-spiegel.
-  github: GITHUB_PLACEHOLDER,
+  spellcheck: false,
+  prevVersion: [],
+  github: "https://github.com/Logius-standaarden/ODRL-AP-NL",
   authors:
     [
       {
@@ -185,5 +154,4 @@ loadRespecWithConfiguration({
       publisher: "ICTU"
     }
   },
-  postProcess: [githubNaarGitlab],
 });

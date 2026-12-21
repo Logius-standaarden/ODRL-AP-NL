@@ -18,7 +18,7 @@ voor toegangsbeleid, opgesteld in de werkgroep Federatieve Toegangsverlening.
 Status: skelet op de structuur van de werksessie van 6 oktober 2026. De
 secties worden door de werkgroep gevuld.
 
-- Specificatie (ReSpec): https://digilab.overheid.nl.gitlab.io/ecosystem/ftv/odrl-ap-nl/
+- Werkversie (ReSpec): https://logius-standaarden.github.io/ODRL-AP-NL/
 - Spectekst: `sections/`, een markdownbestand per sectie, ingeladen door `index.html`
 - ReSpec-configuratie en literatuurlijst: `js/config.mjs`
 
