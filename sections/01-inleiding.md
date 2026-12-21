@@ -12,10 +12,6 @@ ODRL-AP-NL definieert een applicatieprofiel op ODRL waarmee gegevensaanbieders e
 Relatie met 'gewone' ODRL profielen expliciet maken. We zeggen nu applicatieprofiel omdat we expliciet niet een overheidsdomein definieren. (Maar suggereren wel hoe je dat zou moeten willen doen)
 </div>
 
-<div class="issue" title="Inbreng werksessie 6 oktober 2026">
-- Aandachtspunt uit de sessie: het document gaat al snel diep de techniek in. Voor "anderen" moet het doel, het nut en het toepassingsgebied van het profiel goed duidelijk gemaakt kunnen worden.
-</div>
-
 ## Doelgroep
 
 Nederlandse overheden (Rijk, provincies, gemeenten en waterschappen) en instellingen uit de (semi-)publieke sector.
@@ -45,26 +41,12 @@ Buiten scope:
   - toegang tot fysieke objecten;
   - normen voor datakwaliteit. Daarvoor kan [[DQV]] worden gebruikt.
 
-<div class="issue" title="Overheidsbrede patronen">
-Werklijst van patronen waarvoor het profiel richtlijnen geeft. De lijst hoort niet in de scopetekst en wordt later samengevat uit de toevoegingen in [[[#informatiemodel]]].
-
-- medewerker in organisatie en afdeling
-- doelbinding
-- juridisch brede doelgroepen (alle burgers met attributen X en Y)
-
+<div class="issue" title="[2a] Patroon: medewerker in organisatie en afdeling">
+Het profiel geeft richtlijnen voor het patroon medewerker in organisatie en afdeling. Uit te werken in [[[#informatiemodel]]].
 </div>
 
-<div class="issue" title="Processen en analytische gegevens">
-Beide zijn nu in scope: beleid voor de uitvoering van processen en dienstverlening, en beleid voor het beschikbaar maken van gegevens voor analyse. In het overleg van 20 november 2026 is de verwachting uitgesproken dat processen op termijn een eigen soort profiel vragen. Splitsen kan later. Vervalt een van beide, dan vraagt dat afstemming met de opdrachtgevers van de deelnemers.
-</div>
-
-<div class="issue" title="Dataspace Protocol">
-De aansluiting op [[DSP]] staat in [[[#im-dsp]]]. Nog open:
-
-- Bij toegangsbeleid met een wettelijke basis ligt de verhouding tussen de partijen vooraf vast en volgt het beleid uit de regelgeving. Te beantwoorden: hoe een aanbod in de Nederlandse context tot stand komt, en of het uit regelgeving wordt afgeleid.
-- DSP legt de policy op een andere plaats in de catalogus dan DCAT-AP-NL, zie [[[#ld-dcat-ap-nl]]].
-- Onderhandeling met meerdere aanbieders is een mogelijke plaats voor de vraagstukken bij het combineren van bronnen.
-
+<div class="issue" title="[2b] Patroon: doelbinding">
+Het profiel geeft richtlijnen voor het patroon doelbinding. Uit te werken in [[[#informatiemodel]]].
 </div>
 
 ## Delta-principe
@@ -91,25 +73,12 @@ Het informatiemodelniveau beschrijft de gegevens los van de techniek. Het applic
 Beleid voor toetreding tot een datastelsel valt buiten de scope. Een datastelsel is in dit profiel geen doelobject van beleid. De voorwaarden van een datastelsel kunnen wel als samenhangende set van toestemmingen, verboden en verplichtingen worden gepubliceerd. Beleid op een dataset hergebruikt die regels.
 </div>
 
-<div class="issue" title="Relatie tussen de niveaus">
+<div class="issue" title="[5] Relatie tussen de niveaus">
 Nog niet vastgelegd is hoe beleid op een lager niveau verwijst naar het beleid op het niveau erboven waarbinnen het geldt, en hoe de objecten van de niveaus aan elkaar hangen. Kandidaten: `prov:wasDerivedFrom` tussen de policies; `odrl:partOf` tussen de doelobjecten.
 </div>
 
-<div class="issue" title="Relatie met MIM">
+<div class="issue" title="[6] Relatie met MIM">
 @Rob: de niveaus informatiemodel en applicatie relateren aan de niveaus 2, 3 en 4 van [[MIM]].
-</div>
-
-<div class="issue" title="Aantekeningen uit het overleg">
-
-1 - relatie domeinspecifieke ODRL profielen
-2 -
-3 -
-4 - wel in scope; niet perse normatief - odrl evaluator of AuthZEN dynamiek
-
-- Stelselniveau (RvIG aansluitvoorwaarden; Federatief Datastelsels)
-- Omschrijvende policy op een publieke dataset (DCAT-AP-NL niveau)
-- Voor een applicatie op echt specifieke velden/kolommen in tabellen/resultaten
-
 </div>
 
 ## Leeswijzer

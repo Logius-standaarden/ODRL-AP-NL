@@ -16,7 +16,7 @@ Het is AANBEVOLEN om een overheidsorganisatie als `odrl:Party` te identificeren 
 
 </aside>
 
-<div class="issue" title="Partijen die geen overheidsorganisatie zijn">
+<div class="issue" title="[20] Partijen die geen overheidsorganisatie zijn">
 Voor organisaties buiten TOOI (bedrijven, zorgaanbieders, onderwijsinstellingen) en voor de identificatie van natuurlijke personen is nog geen keuze gemaakt. Kandidaten: OIN, KVK-nummer, en voor personen het uitgangspunt dat zij in gepubliceerd beleid nooit individueel maar alleen als doelgroep voorkomen.
 </div>
 
@@ -79,20 +79,8 @@ ex:regel-inzage a odrl:Permission ;
 
 De refinement bepaalt wie tot de doelgroep behoort, niet hoe de PDP het kenmerk bij een toegangsverzoek vaststelt.
 
-<div class="issue" title="Erkende leftOperands">
+<div class="issue" title="[21] Erkende leftOperands">
 Het profiel mint geen eigen leftOperands, maar verklaart bestaande eigenschappen als `odrl:LeftOperand`; het voorbeeld gebruikt `foaf:age`. De lijst van erkende leftOperands komt in [[[#reg-leftoperands]]].
 </div>
 
 **Meerdere groepen.** Een PartyCollection heeft ten hoogste één `odrl:source`, en meerdere refinements vormen een doorsnede. Een vereniging van groepen wordt daarom niet als één collectie vastgelegd, maar als een regel per groep, of als subsets van een bestaande, ruimere collectie. Bij opsombare partijen, zoals organisaties, MAG het lidmaatschap ook per partij met `odrl:partOf` worden vastgelegd.
-
-<div class="issue" title="Vereniging van collecties">
-ODRL 2.2 kent geen set-operaties op collecties. Een benoemde vereniging vraagt een eigen term; het profiel definieert die niet. In te brengen bij de ODRL Community Group voor ODRL 3.
-</div>
-
-<div class="issue" title="Nog uit te werken">
-
-- Rol van een partij: eigenaar, partner, service provider (`org:Role`, NORA-rollen)
-- Machtiging en vertegenwoordiging (agents)
-- Identificatie van partijen buiten TOOI
-
-</div>

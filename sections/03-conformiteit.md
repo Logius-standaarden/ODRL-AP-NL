@@ -24,14 +24,3 @@ Tekst van de werkgroep. Hier komt wanneer een policy of implementatie conform OD
 | 12 | Een verwerkingsverzoek in JSON is met een JSON-LD-context naar de Linked Data-weergave te vertalen | MOET | [[[#im-verwerkingsverzoek-klasse]]] |
 | 13 | Een policy heeft de beleidssoort `odrl:Set`, `odrl:Offer`, `odrl:Request` of `odrl:Agreement` | MOET | [[[#im-beleidssoorten]]] |
 | 14 | De beleidssoorten `odrl:Ticket`, `odrl:Assertion` en `odrl:Privacy` worden niet gebruikt | MAG NIET | [[[#im-beleidssoorten]]] |
-
-<div class="issue" title="Inbreng werksessie 6 oktober 2026">
-
-- SHOULD: asset types (hiërarchieën)
-- MAY en MUST: leeg
-- odrl:profile-verklaring (voorbereid)
-- MOET/ZOU-overzicht, SHACL-toetsing (voorbereid)
-- evaluatieregels (deny-by-default, alles-of-niets) (voorbereid)
-- Toetsregels (SHACL) bij elke normatieve uitspraak (voorbereid)
-
-</div>

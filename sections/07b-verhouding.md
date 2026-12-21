@@ -6,7 +6,7 @@ Tekst van de werkgroep. Hier komt hoe het profiel zich verhoudt tot de Visualisa
 
 **Baseline.** [[AUTHZEN-NLGOV]].
 
-<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+<div class="issue" title="[50] Inbreng werksessie 6 oktober 2026">
 
 - AuthZEN conformsToPolicy
 - Voorbeelden samenwerking / afwijking AuthZEN

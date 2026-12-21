@@ -6,13 +6,13 @@ Tekst van de werkgroep. Hier komt de opbouw van de Nederlandse toevoegingen per 
 
 **Baseline.** Het informatiemodel van [[ODRL]] 2.2.
 
-<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+<div class="issue" title="[10] Inbreng werksessie 6 oktober 2026">
 
 - Toegestane acties
 
 </div>
 
-<div class="issue" title="Klassenbeschrijvingen">
+<div class="issue" title="[11] Klassenbeschrijvingen">
 @Rob schrijft per ODRL-klasse die het profiel hanteert een beschrijving (overleg van 25 november 2026). Welke eigenschappen verplicht of optioneel zijn, volgt daarna.
 </div>
 

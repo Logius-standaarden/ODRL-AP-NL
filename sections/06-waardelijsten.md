@@ -6,7 +6,7 @@ Tekst van de werkgroep. Hier komen de waardelijsten en registers waarnaar het pr
 
 **Baseline.** [[ODRL-VOCAB]]: de Common Vocabulary.
 
-<div class="issue" title="Inbreng werksessie 6 oktober 2026">
+<div class="issue" title="[47] Inbreng werksessie 6 oktober 2026">
 
 - TOOI
 - NL-SBB, ook grondslagen
@@ -49,6 +49,6 @@ Het profiel definieert één eigen leftOperand, `apnl:verwerkingsverzoek`. Voor 
 | `foaf:age` | FOAF | `xsd:integer`, jaren | leeftijd van een partij, [[[#im-partijen]]] |
 | `apnl:verwerkingsverzoek` | dit profiel | `apnl:Verwerkingsverzoek` | het verzoek dat tegen technisch beleid wordt getoetst, [[[#im-technisch-beleid]]] |
 
-<div class="issue" title="Lijst aanvullen">
+<div class="issue" title="[48] Lijst aanvullen">
 Aan te vullen vanuit [[[#im-constraints]]]: doel, kanaal, rol, organisatie van de partij.
 </div>
