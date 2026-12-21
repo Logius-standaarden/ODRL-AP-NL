@@ -9,7 +9,7 @@ ODRL (Open Digital Rights Language) biedt een gestandaardiseerde, machine-leesba
 ODRL-AP-NL definieert een applicatieprofiel op ODRL waarmee gegevensaanbieders en -afnemers toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van publieke taken eenduidig kunnen omschrijven en beschikbaar maken.
 
 <div class="note" title="Placeholder">
-Relatie met 'gewone' ODRL profielen expliciet maken. We zeggen nu applicatieprofiel omdat we expliciet niet een overheidsdomein definieren. (Maar suggereren wel hoe je dat zou moeten willen doen)
+Relatie met 'gewone' ODRL profielen expliciet maken. We zeggen nu applicatieprofiel omdat we expliciet niet een overheidsdomein definiëren. (Maar suggereren wel hoe je dat zou moeten willen doen)
 </div>
 
 ## Doelgroep
@@ -42,11 +42,11 @@ Buiten scope:
   - normen voor datakwaliteit. Daarvoor kan [[DQV]] worden gebruikt.
 
 <div class="issue" title="[2a] Patroon: medewerker in organisatie en afdeling">
-Het profiel geeft richtlijnen voor het patroon medewerker in organisatie en afdeling. Uit te werken in [[[#informatiemodel]]].
+Beleid kan gebruikt worden om een concept uit te drukken als "medewerker van afdeling X met rol Y". Mogelijk kan hier, net zoals voor doelgroepen als PartyCollection met refinements, een vergelijkbare structuur voor ontwikkeld worden.
 </div>
 
 <div class="issue" title="[2b] Patroon: doelbinding">
-Het profiel geeft richtlijnen voor het patroon doelbinding. Uit te werken in [[[#informatiemodel]]].
+Veel toegangsbeleid binnen de overheid wordt beperkt tot een gegeven doelbinding. Hier kan ook een standaardpatroon voor ontwikkeld worden; waarschijnlijk door een leftOperand voor dpv:Purpose te definiëren.
 </div>
 
 ## Delta-principe
@@ -73,12 +73,13 @@ Het informatiemodelniveau beschrijft de gegevens los van de techniek. Het applic
 Beleid voor toetreding tot een datastelsel valt buiten de scope. Een datastelsel is in dit profiel geen doelobject van beleid. De voorwaarden van een datastelsel kunnen wel als samenhangende set van toestemmingen, verboden en verplichtingen worden gepubliceerd. Beleid op een dataset hergebruikt die regels.
 </div>
 
-<div class="issue" title="[5] Relatie tussen de niveaus">
-Nog niet vastgelegd is hoe beleid op een lager niveau verwijst naar het beleid op het niveau erboven waarbinnen het geldt, en hoe de objecten van de niveaus aan elkaar hangen. Kandidaten: `prov:wasDerivedFrom` tussen de policies; `odrl:partOf` tussen de doelobjecten.
+<div class="issue" title="[5] Relatie tussen de niveaus en MIM">
+Er is nog niet vastgelegd hoe beleid op een lager niveau verwijst naar het beleid op het niveau erboven waarbinnen het geldt, en hoe de objecten van de niveaus aan elkaar hangen. Dit zou met `prov:wasDerivedFrom` kunnen gebeuren, maar dat heeft ook overlap met versionering.
 </div>
 
 <div class="issue" title="[6] Relatie met MIM">
-@Rob: de niveaus informatiemodel en applicatie relateren aan de niveaus 2, 3 en 4 van [[MIM]].
+In de gesprekken bleek dat er een sterke koppeling lijkt te zijn tussen de genoemde niveaus en MIM-niveaus.
+Er moet nog verkend worden met MIM-specialisten of die koppeling echt één op één standhoudt. Het toekomstbeeld van niveaus die direct vertaald kunnen worden naar MIM-modellen op de corresponderende niveaus werd als waardevol gezien.
 </div>
 
 ## Leeswijzer

@@ -6,14 +6,12 @@ Tekst van de werkgroep. Hier komt de opbouw van de Nederlandse toevoegingen per 
 
 **Baseline.** Het informatiemodel van [[ODRL]] 2.2.
 
-<div class="issue" title="[10] Inbreng werksessie 6 oktober 2026">
-
-- Toegestane acties
-
+<div class="issue" title="[10] Beperken van toegestane acties">
+Er zou gekozen kunnen worden om voor acties een standaard stramien te kiezen; waarschijnlijk gebaseerd op GDPR-termen die mogelijk in DPV beschikbaar zijn. Waarschijnlijk is dit te beperkend; maar het is nog niet expliciet besproken als onderwerp.
 </div>
 
 <div class="issue" title="[11] Klassenbeschrijvingen">
-@Rob schrijft per ODRL-klasse die het profiel hanteert een beschrijving (overleg van 25 november 2026). Welke eigenschappen verplicht of optioneel zijn, volgt daarna.
+Er moet gekozen worden hoe het profiel weer te geven. DCAT-AP-NL benoemt alle relaties per klasse. ODRL-AP-NL geeft aan delta's te willen definiëren. Die twee aanpakken lijken met elkaar te conflicteren aangezien de ToC van een delta-aanpak per klasse/relatie een overzicht lijkt te impliceren.
 </div>
 
 <section id="im-policy" data-include="sections/04a-policy.md" data-include-format="markdown"></section>

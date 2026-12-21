@@ -77,7 +77,7 @@ ex:vw-technisch a odrl:Constraint , dpv:TechnicalMeasure ;
 </aside>
 
 <div class="issue" title="[30] Verwijzing naar technisch beleid">
-De vorm van de rightOperand is nog niet vastgelegd. Te bespreken: of het profiel die verwijzing uitschrijft, en zo ja hoe. Kandidaten: een beschrijving van het beleidsbestand met formaat, locatie, ingang en hash; een verwijzing naar een beleidsbundel met versie; een verwijzing naar het Policy Decision Point dat het beleid uitvoert.
+De vorm van de rightOperand is nog niet vastgelegd. Te bespreken: of het profiel die verwijzing uitschrijft, en zo ja hoe. Waarschijnlijk zal dit niet vastgelegd worden in dit profiel aangezien de structuur kan verschillen per PDP. Waarschijnlijk zal OpenFTV zijn eigen klasse hiervoor definiëren; maar die zal niet op dit niveau afgedwongen of aanbevolen worden.
 </div>
 
 ### LeftOperand `apnl:verwerkingsverzoek` {#im-verwerkingsverzoek}
@@ -158,11 +158,11 @@ Een verwerkingsverzoek in JSON MOET met een JSON-LD-context naar deze weergave t
 Een subprofiel MAG een subklasse van `apnl:Verwerkingsverzoek` definiëren die vastlegt welke eigenschappen subject, action, resource en context dragen.
 
 <div class="issue" title="[31] Verwerkingsverzoek van een subprofiel">
-Nog niet vastgelegd is hoe een constraint aangeeft welke subklasse van `apnl:Verwerkingsverzoek` het technische beleid verwacht. Kandidaten: een leftOperand per subprofiel onder `apnl:verwerkingsverzoek`; een eigenschap van het technische beleid waarnaar de rightOperand verwijst.
+Er is nog niet vastgelegd hoe een constraint aangeeft welke subklasse van `apnl:Verwerkingsverzoek` het technische beleid verwacht.
 </div>
 
 <div class="issue" title="[32] Aansluiting op de ODRL-klassen">
-Te bespreken: of de knopen van het verzoek de ODRL-klassen dragen (subject als `odrl:Party`, action als `odrl:Action`, resource als `odrl:Asset`), zodat een verzoek rechtstreeks tegen de partijen, handelingen en doelobjecten van een regel te leggen is.
+Te bespreken: of de AuthZEN-velden ook gekoppeld worden aan corresponderende ODRL-klassen (subject als `odrl:Party`, action als `odrl:Action`, resource als `odrl:Asset`).
 </div>
 
 <div class="issue" title="[33] Context en naamgeving">

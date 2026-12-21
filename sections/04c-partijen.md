@@ -80,7 +80,7 @@ ex:regel-inzage a odrl:Permission ;
 De refinement bepaalt wie tot de doelgroep behoort, niet hoe de PDP het kenmerk bij een toegangsverzoek vaststelt.
 
 <div class="issue" title="[21] Erkende leftOperands">
-Het profiel mint geen eigen leftOperands, maar verklaart bestaande eigenschappen als `odrl:LeftOperand`; het voorbeeld gebruikt `foaf:age`. De lijst van erkende leftOperands komt in [[[#reg-leftoperands]]].
+Het profiel moet kiezen hoe om te gaan met het definiëren van leftOperands. Een beperkt aantal (bijvoorbeeld verwerkingsverzoek) zou in dit profiel gedefinieerd kunnen worden maar een overzicht van alle mogelijke leftOperands voor overheidscontext lijkt niet in scope. Mogelijk kan ook voor ODRL-AP-NL scope gekozen worden om leftOperands toe te staan zonder dat deze expliciet gedefinieerd hoeven te worden (en dus van ODRL 2.2 af te wijken daarin).
 </div>
 
 **Meerdere groepen.** Een PartyCollection heeft ten hoogste één `odrl:source`, en meerdere refinements vormen een doorsnede. Een vereniging van groepen wordt daarom niet als één collectie vastgelegd, maar als een regel per groep, of als subsets van een bestaande, ruimere collectie. Bij opsombare partijen, zoals organisaties, MAG het lidmaatschap ook per partij met `odrl:partOf` worden vastgelegd.

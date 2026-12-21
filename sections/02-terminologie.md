@@ -17,7 +17,5 @@ beschreven in [[rfc2119]].
 | … | … | … | … |
 
 <div class="issue" title="[8] Policy, set en regel">
-Uit de werkgroep van 24 november 2026. De termen policy, beleid, beleidsset en regel lopen door elkaar. In een organisatie wordt 'policy' als 'beleid' gelezen, terwijl een `odrl:Set` alleen een groepering van regels is. Dezelfde regel kan onder een set per bron (een wet, een convenant) en onder een set per dataset hangen.
-
-Op te nemen: de Nederlandse termen voor `odrl:Policy`, `odrl:Set` en `odrl:Rule` in de brugtabel, en een schema dat laat zien hoe wet- en regelgeving, sets en regels samenhangen. Voorstel voor de termen: een set is een regelset en geen beleidsset.
+Soms wordt policy/beleid gebruikt als algemeen concept en soms als verwijzing naar de concrete klasse in ODRL. Daar moet een standaard formatteringsconventie voor komen en het document moet gecontroleerd worden of dat overal goed is gebeurd.
 </div>

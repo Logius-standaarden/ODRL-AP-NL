@@ -6,13 +6,6 @@ Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op Permission, Pr
 
 **Baseline.** [[ODRL]] 2.2: de klassen Permission, Prohibition en Duty.
 
-<div class="issue" title="[24] Inbreng werksessie 6 oktober 2026">
-
-- Toegestane acties
-- Standaard beschrijving prohibitions & obligations
-- Obligation & Prohibition Compliance Proving
-- Doelbinding op elke permissie (voorbereid)
-- Permission/Prohibition/Duty: doelbinding verplicht, standaard-duties (voorbereid)
-- Technische/organisatorische realisatie (voorbereid)
-
+<div class="issue" title="[24] Standaard prohibitions & obligations">
+Er zou gekozen kunnen worden om in dit profiel een aantal standaard prohibitions & obligations voor de overheidscontext te definiëren. Algemene principes van bestuur, dataminimalisatie, respecteren van doelbinding en dat soort zaken. Te bespreken of dit wenselijk is of dat het te gedetailleerd is voor deze spec.
 </div>
