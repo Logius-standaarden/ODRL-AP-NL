@@ -1,10 +1,10 @@
 # Policy
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op odrl:Policy.
-</div>
+**Baseline.** [[ODRL]] 2.2: de klasse Policy.
 
-**Baseline.** [[ODRL]] 2.2: de klasse Policy. Voor links tussen policies en voor versies en tijd, zie [[[#visualisatie]]].
+<div class="issue" title="[46a] Versies en tijd">
+De ODRL Visualisation Note [[ODRL-VIS]] beschrijft een conventie voor versies van beleid en de periode waarin een versie geldt. Het is niet zeker dat de Note internationaal wordt overgenomen. Voorstel (werkgroep van 24 november 2026, nog niet in de schrijversgroep besproken): de conventie hier opnemen als Nederlandse conventie, en niet naar de Note verwijzen als baseline.
+</div>
 
 <div class="issue" title="[13] Verwijzen naar wetgeving">
 Voorstel uit het overleg van 25 november 2026.

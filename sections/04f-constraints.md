@@ -1,12 +1,6 @@
 # Constraints en refinements
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komen de Nederlandse leftOperands, operatoren en refinements.
-</div>
-
 **Baseline.** [[ODRL]] 2.2: de klassen Constraint en LogicalConstraint, en refinements op Action, Asset en Party.
-
-De leftOperands die het profiel erkent, staan in [[[#reg-leftoperands]]].
 
 <div class="issue" title="[29] Locatiegebonden voorwaarden">
 Inbreng van Niels (18 november 2026). Voor de Green Deal Data Space zijn location policies uitgewerkt als aanvulling op de policies van [[DSP]]. Zij maken toegang afhankelijk van locatie en detailniveau: een afnemer ziet een deel van het gebied wel en een deel niet, of een deel gedetailleerd en een deel geaggregeerd. Niels heeft ze vastgelegd als OGC Building Block. Te bespreken: of het profiel hiervoor leftOperands erkent.
@@ -78,6 +72,10 @@ ex:vw-technisch a odrl:Constraint , dpv:TechnicalMeasure ;
 
 <div class="issue" title="[30] Verwijzing naar technisch beleid">
 De vorm van de rightOperand is nog niet vastgelegd. Te bespreken: of het profiel die verwijzing uitschrijft, en zo ja hoe. Waarschijnlijk zal dit niet vastgelegd worden in dit profiel aangezien de structuur kan verschillen per PDP. Waarschijnlijk zal OpenFTV zijn eigen klasse hiervoor definiëren; maar die zal niet op dit niveau afgedwongen of aanbevolen worden.
+</div>
+
+<div class="issue" title="[46b] Weergave van technische en organisatorische invulling">
+De ODRL Visualisation Note [[ODRL-VIS]] beschrijft een conventie voor de weergave van de technische en organisatorische invulling van voorwaarden. Het is niet zeker dat de Note internationaal wordt overgenomen. Voorstel (werkgroep van 24 november 2026, nog niet in de schrijversgroep besproken): de conventie hier opnemen als Nederlandse conventie, en niet naar de Note verwijzen als baseline.
 </div>
 
 ### LeftOperand `apnl:verwerkingsverzoek` {#im-verwerkingsverzoek}

@@ -8,10 +8,6 @@ ODRL (Open Digital Rights Language) biedt een gestandaardiseerde, machine-leesba
 
 ODRL-AP-NL definieert een applicatieprofiel op ODRL waarmee gegevensaanbieders en -afnemers toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van publieke taken eenduidig kunnen omschrijven en beschikbaar maken.
 
-<div class="note" title="Placeholder">
-Relatie met 'gewone' ODRL profielen expliciet maken. We zeggen nu applicatieprofiel omdat we expliciet niet een overheidsdomein definiëren. (Maar suggereren wel hoe je dat zou moeten willen doen)
-</div>
-
 ## Doelgroep
 
 Nederlandse overheden (Rijk, provincies, gemeenten en waterschappen) en instellingen uit de (semi-)publieke sector.
@@ -51,10 +47,6 @@ Veel toegangsbeleid binnen de overheid wordt beperkt tot een gegeven doelbinding
 
 ## Delta-principe
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt hoe het profiel zich beperkt tot wat bovenop de baseline komt.
-</div>
-
 ## Niveaus van toegangsbeleid {#niveaus}
 
 *Niet normatief*
@@ -83,7 +75,3 @@ Er moet nog verkend worden met MIM-specialisten of die koppeling echt één op �
 </div>
 
 ## Leeswijzer
-
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt de opbouw van dit document.
-</div>

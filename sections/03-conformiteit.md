@@ -1,9 +1,5 @@
 # Conformiteit
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt wanneer een policy of implementatie conform ODRL-AP-NL is.
-</div>
-
 **Baseline.** De eisen die [[ODRL]] 2.2 al stelt; de profielverklaring volgens [[ODRL-PROFILE-BP]].
 
 **Overzicht normatieve uitspraken**

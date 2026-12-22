@@ -1,66 +1,52 @@
 # Linked Data-integratie
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt hoe het profiel wordt opgenomen in het bredere Linked Data-speelveld, op Nederlands, Europees en internationaal niveau.
-</div>
-
 **Baseline.** [[ODRL-VOCAB]]: de ODRL-namespace en het profielmechanisme; [[ODRL-PROFILE-BP]].
 
-<div class="issue" title="[34] Inbreng werksessie 6 oktober 2026">
+<div class="issue" title="[34a] Labels">
 
-- Gelokaliseerde labels en definities: @nl verplicht; @en of ontbrekend aanbevolen (voorbereid)
-- Groepering via SHACL: selectie/beperking shape idioom (voorbereid)
-- rightOperand als DatatypeProperty: IRI's toestaan; agenderen voor ODRL 3 (voorbereid)
+Om ODRL te kunnen visualiseren moeten IRI's tekstuele labels hebben. Er moet gedefinieerd worden hoe dat ondersteund wordt. Voor ondersteunde talen kunnen labels met @nl / @en en dergelijke ondersteund worden. De vraag is vooral of/hoe labels zonder @tld annotatie opgenomen worden.
 
+</div>
+
+<div class="issue" title="[34b] Groepering op basis van attributen">
+Er zijn overeenkomsten met een grote hoeveelheid Permissions (zoals de fijnmazige doelbindingen voor BRP). Om die effectief te kunnen visualiseren is het handig om die te kunnen groeperen.
+De Visualisation Note stelt hiervoor een qb:DimensionProperty IRI voor op geselecteerde relaties. Dit is makkelijk te doen maar ietwat vergezocht. Er kan ook een relatie voor gedefinieerd worden in dit profiel óf de SHACL van een domeinprofiel kan gebruikt worden om gepaste groeperingselementen te vinden (een relatie die gegarandeerd is om altijd één waarde te hebben).
+
+</div>
+
+<div class="issue" title="[34c] rightOperand afwijking">
+
+ODRL 2.2 zelf definieert de rightOperand als een enkelvoudige waarde (DatatypeProperty). In de praktijk worden echter ook IRI's toegestaan en dat is essentieel voor ons gebruik van ODRL. Daar willen we dus een uitzondering voor definiëren in ons profiel.
 </div>
 
 ## Ontologie en namespace {#ld-ontologie}
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komen de ontologie met de eigen termen van het profiel, de namespace waarin die wordt gepubliceerd en het URI-patroon.
-</div>
-
-<div class="issue" title="[35] Ontologie">
-Het profiel definieert eigen termen, zoals `apnl:conformsToPolicy` en `apnl:Verwerkingsverzoek`, en krijgt daarom een ontologie (werkgroep van 24 november 2026). Te bespreken: het voorvoegsel, `apnl:` of `odrl-ap-nl:`.
+<div class="issue" title="[35] Ontologie prefix">
+Het profiel definieert eigen termen, zoals `:conformsToPolicy`. Het krijgt daarom een eigen ontologie. Het voorvoegsel daarvan dient nog wel gekozen te worden. `odrlapnl` lijkt het meest logisch gezien de keuze voor 'dcatapnl-sh' bij DCAT-AP-NL.
 </div>
 
 <div class="issue" title="[36] Namespace en URI-patroon">
-De namespace `https://standaarden.overheid.nl/odrl-ap-nl/` is een werkversie. Voorstel van @Rob (overleg van 25 november 2026): publiceren onder `https://identifier.overheid.nl/`, met een eigen pad voor ODRL. Logius beheert dat domein en leidt verzoeken door tot en met dat pad. De beheerder van het profiel bouwt zelf de resolver voor alles daarachter. @Rob stemt het voorstel af binnen Logius.
-
-Het URI-patroon volgt uit de klassen die het profiel hanteert. Te bespreken: of het patroon aansluit op wat andere overheidsprojecten hanteren.
+De namespace `https://standaarden.overheid.nl/odrl-ap-nl/` is een werkversie. Voorstel van @Wessel is om het te publiceren onder `https://identifier.overheid.nl/`, met een eigen pad voor ODRL-AP-NL. Logius beheert dat domein en leidt verzoeken door tot en met dat pad. De beheerder van het profiel bouwt zelf de resolver voor alles daarachter. @Wessel stemt het voorstel af binnen Logius.
 </div>
 
 ## Eigenaarschap van vocabulaires en waardelijsten
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt de voorkeursladder voor elke term die het profiel nodig heeft: eerst een bestaand vocabulaire vinden, dan de term aandragen bij de verantwoordelijke beheerder, en pas als laatste redmiddel zelf een term minten.
-</div>
+<div class="issue" title="[37] Principes eigenaarschap ontologieën">
 
-<div class="issue" title="[37] Inbreng werksessie 6 oktober 2026">
+We willen uitschrijven hoe we aanraden om te gaan met (keuze van) vocabularies. Dit is in volgorde van wenselijkheid:
 
-- Eigenaarschap van waardelijsten (AANDACHTSPUNT)
-- Principes(lijst?): zoeken / aandragen / zelf
-- Ontologieen hergebruiken of zelf definieren (voorbereid)
-- Voorkeursladder als opening van dit hoofdstuk: bestaand vocabulaire vinden, vocabulaire aandragen bij de verantwoordelijke, zelf minten als last resort
+1. bestaande ontologie/relaties hergebruiken; mits de definitie overeenkomt. De definitie mag generieker/algemener zijn.
+2. aandragen van de ontologie/relaties bij de gewenste/logische eigenaar
+3. zelf definiëren van de ontologie/relaties
 
 </div>
 
 ## Integratie in DCAT-AP-NL {#ld-dcat-ap-nl}
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt de verwijzing vanuit een DCAT-AP-NL-record naar de policyset (het makkelijke deel) en hoe de verwezen beleidsdata bij harvesting wordt meegenomen (het moeilijke deel).
-</div>
-
 **Baseline.** [[DCAT-AP-NL]] en [[DCAT-3]] §6.4.22 (`odrl:hasPolicy`).
 
-<div class="issue" title="[38] Inbreng werksessie 6 oktober 2026">
-
-- DCAT-AP-NL
-- (SKOS / SBB) → DCAT voor catalogusbeschrijving
-- Stelselcatalogus
-- Vindbaarheid van beleid: Koppeling vanuit DCAT-AP-NL-record? (bij 4.5 Assets, voorbereid)
-- DCAT-AP-NL: omschrijven hoe DCAT het beleid ook fysiek kan vinden? hasPolicy toevoegen op DataService? (voorbereid)
-
+<div class="issue" title="[38] Harvesting in DCAT ecosysteem">
+Er zou beschreven kunnen worden hoe de ODRL triples meegenomen zouden worden bij de harvesting aanpak van DCAT binnen de Nederlandse overheid. Aangezien DCAT-AP-NL dat zelf ook niet definieert is het voorstel om dit *niet* te benoemen in deze standaard.
 </div>
 
 <div class="issue" title="[39] Plaats van odrl:hasPolicy">
@@ -72,88 +58,53 @@ Tekst van de werkgroep. Hier komt de verwijzing vanuit een DCAT-AP-NL-record naa
 Stand: de uitbreiding van `odrl:hasPolicy` naar dataset en dataservice is internationaal bij DCAT aangevraagd. DCAT-AP-NL volgt de uitkomst.
 </div>
 
-<div class="issue" title="[40] Vindbaarheid en ontsluiting van beleid">
-Open is waar gepubliceerd beleid staat en hoe een harvester het ophaalt. Uit het overleg van 18 november 2026:
-
-- Kandidaten voor de plaats zijn data.overheid.nl, op voorwaarde dat de werkgroep een viewer levert, en de catalogus van het Federatief Datastelsel.
-- OGC API Records is een kandidaat voor het koppelvlak. Een record hoeft geen geografische weergave te hebben en kan dus een policy beschrijven. Niels heeft dit nog niet onderzocht.
-- De blueprint van het Data Spaces Support Centre kent meerdere patronen, waaronder een centrale catalogus en een federatieve catalogus die de bronnen harvest. Tussen de Nederlandse datastelsels is hierover nog niets afgesproken.
-- Te bespreken: of dit onderwerp in het profiel hoort of in de afspraken van een stelsel. Het model en de voorzieningen eromheen zijn twee niveaus.
-
-Met Wessel bespreken hoe de harvesters van data.overheid.nl werken.
-</div>
-
 ## Nederlandse standaarden
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt welke Nederlandse standaarden en vocabulaires het profiel hergebruikt en waarvoor.
+<div class="issue" title="[41a] NL-SBB">
+
+Benoem de relatie ten opzichte van NL-SBB.
+
 </div>
 
-<div class="issue" title="[41] Inbreng werksessie 6 oktober 2026">
+<div class="issue" title="[41b] NORA">
 
-- NL-SBB, ook grondslagen
-- NORA rollen mapping ([Rollen van organisaties bij gegevensuitwisseling](https://www.noraonline.nl/wiki/Rollen_van_organisaties_bij_gegevensuitwisseling), met per rol een mapping naar DCAT-AP-NL 3.0; zie ook [Rollen binnen gegevensmanagement](https://www.noraonline.nl/wiki/Rollen_binnen_gegevensmanagement))
-- CPRMV (regels.overheid.nl, ext. op CPSV-AP) (voorbereid)
-- AuthZEN: `apnl:conformsToPolicy` operator definieren (bij 4.6 Constraints en refinements, voorbereid)
+NORA rollen mapping ([Rollen van organisaties bij gegevensuitwisseling](https://www.noraonline.nl/wiki/Rollen_van_organisaties_bij_gegevensuitwisseling), met per rol een mapping naar DCAT-AP-NL 3.0; zie ook [Rollen binnen gegevensmanagement](https://www.noraonline.nl/wiki/Rollen_binnen_gegevensmanagement))
 
 </div>
 
 <div class="issue" title="[42] Register van verwerkingsactiviteiten en logboek dataverwerkingen">
-Uit de werkgroep van 24 november 2026. Het register van verwerkingsactiviteiten beschrijft verwerkingen op het niveau van de activiteit. Toegangsbeleid in ODRL zit daar vaak boven. Het logboek dataverwerkingen verwijst per verwerking naar zo'n activiteit. Te bespreken: of het profiel beschrijft hoe een regel naar een verwerkingsactiviteit verwijst, zodat beleid, register en logboek op elkaar aansluiten.
+Het register van verwerkingsactiviteiten beschrijft verwerkingen op het niveau van de activiteit. Het logboek dataverwerkingen verwijst per verwerking naar zo'n activiteit. Te bespreken: of het profiel beschrijft hoe een regel naar een verwerkingsactiviteit verwijst, zodat beleid, register en logboek op elkaar aan kunnen sluiten.
 </div>
 
 ### TOOI
 
-[[TOOI]] (Thesauri en Ontologieën voor Overheidsinformatie, KOOP) levert de identifiers van overheidsorganisaties en de begrippenschema's waarnaar het profiel verwijst. De registers en schema's staan in [[[#reg-tooi]]].
+[[TOOI]] (Thesauri en Ontologieën voor Overheidsinformatie, KOOP) levert de identifiers van overheidsorganisaties en de begrippenschema's waarnaar het profiel verwijst.
 
 ## Europese standaarden
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt de aansluiting op de Europese vocabulaires en kaders.
-</div>
+<div class="issue" title="[43] Benoemen Europese vocabulaires">
 
-<div class="issue" title="[43] Inbreng werksessie 6 oktober 2026">
+Er moet gekozen worden of, en zo ja welke, gerelateerde Europese vocabulaires benoemd worden. De vraag is óf dit ook betekenisvolle vereisten en aanbevelingen oplevert. Kandidaatstandaarden zijn:
 
-- ELI Legal Resource
-- EU LD benoemen: CPSV / RM(?), CCCEV / VC(?)
-- CCCEV: odrl:Constraint != m8g:Constraint; VC-formaat lenen? (voorbereid)
-- Verifiable Credentials
 - Data Privacy Vocabulary (GDPR; W3C-kern met EU-extensies)
-- DPV voor doel/grondslag-semantiek (voorbereid)
+- ELI Legal Resource
+- CPSV/CPRMV
+- CCCEV (benoemen dat odrl:Constraint niet gelijk is aan m8g:Constraint)
+- Verifiable Credentials
 
 </div>
 
 ## Internationale vocabulaires
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt welke W3C- en andere internationale vocabulaires het profiel hergebruikt.
-</div>
-
 **Baseline.** Vocabulaires die [[ODRL]] 2.2 al hergebruikt: rdf, rdfs, xsd (fundament en datatypes), dct en skos (metadata en termdefinities: `dct:title`, `dct:creator`, `dct:issued`, `dct:modified`, `dct:replaces`, `dct:isReplacedBy`, `skos:definition`, `skos:note`), vcard en foaf (partijen en typen); daarnaast de W3C-vocabulaires org (`org:Role`) en prov ([[PROV-O]]).
 
-<div class="issue" title="[44] Inbreng werksessie 6 oktober 2026">
+<div class="issue" title="[44] Benoemen internationale vocabulaires">
 
-- DQV / PROV
-- DQV: verdieping met externe experts
-- prov:hadRole
+Vergelijkbaar aan de EU standaarden discussie. De vraag is echter op dit niveau nog groter of dit niet vanzelfsprekend is en beter weggelaten kan worden.
 
-</div>
+Kandidaten:
 
-## Vocabulairekeuze per begrip
-
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt per begrip uit het informatiemodel welke term uit welk vocabulaire het draagt.
-</div>
-
-<div class="issue" title="[45] Inbreng werksessie 6 oktober 2026">
-
-- Herkomst: `prov:hadPrimarySource` naar het besluit/de wet (bij 4.1 Policy, voorbereid)
-- `odrl:uid` identifier (bij 4.1 Policy, voorbereid)
-- Aanbod -> Verzoek -> Overeenkomst relaties: `prov:wasDerivedFrom` of `apnl:___` (bij 4.2 Offer, Request en Agreement, voorbereid)
-- Rol: `org:Role` ? (bij 4.3 Partijen, voorbereid)
-- Doelgroep: `apnl:....` ? (bij 4.3 Partijen, voorbereid)
-- Technische/organisatorische realisatie: dpv:OrganizationalMeasure dpv:TechnicalMeasure (bij 4.4 Regels, voorbereid)
-- Doelbinding: `odrl:purpose` naar `dpv:Purpose` (bij 4.6 Constraints en refinements, voorbereid)
-- Kanaal/verstrekkingsvorm: `odrl:deliveryChannel` -> ?? (bij 4.6 Constraints en refinements, voorbereid)
+- PROV
+- DCT
 
 </div>

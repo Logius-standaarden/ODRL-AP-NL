@@ -1,9 +1,5 @@
 # Informatiemodel
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komt de opbouw van de Nederlandse toevoegingen per ODRL-klasse.
-</div>
-
 **Baseline.** Het informatiemodel van [[ODRL]] 2.2.
 
 <div class="issue" title="[10] Beperken van toegestane acties">

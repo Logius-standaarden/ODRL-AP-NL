@@ -2,7 +2,7 @@
 
 ## Identificatie van partijen
 
-Het is AANBEVOLEN om een overheidsorganisatie als `odrl:Party` te identificeren met haar identifier uit [[TOOI]], als IRI van de partij. TOOI kent een register per soort organisatie, zie [[[#reg-tooi]]]. De identifier verwijst naar de registratie met naam, soort en overige kenmerken van de organisatie; een policy herhaalt die niet en volstaat met een `rdfs:label`.
+Het is AANBEVOLEN om een overheidsorganisatie als `odrl:Party` te identificeren met haar identifier uit [[TOOI]], als IRI van de partij. TOOI kent een register per soort organisatie. De identifier verwijst naar de registratie met naam, soort en overige kenmerken van de organisatie; een policy herhaalt die niet en volstaat met een `rdfs:label`.
 
 <aside class="example" title="Een gemeente als partij">
 

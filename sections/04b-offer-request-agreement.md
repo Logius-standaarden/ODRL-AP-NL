@@ -1,9 +1,5 @@
 # Offer, Request en Agreement
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op Offer, Request en Agreement en hun onderlinge relaties.
-</div>
-
 **Baseline.** [[ODRL]] 2.2: de beleidssoorten Offer en Agreement; [[ODRL-VOCAB]]: Request.
 
 ## Aanbod, verzoek en overeenkomst per niveau {#im-totstandkoming}

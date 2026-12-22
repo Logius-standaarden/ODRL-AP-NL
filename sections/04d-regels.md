@@ -1,9 +1,5 @@
 # Regels
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komen de Nederlandse toevoegingen op Permission, Prohibition en Duty.
-</div>
-
 **Baseline.** [[ODRL]] 2.2: de klassen Permission, Prohibition en Duty.
 
 <div class="issue" title="[24] Standaard prohibitions & obligations">
