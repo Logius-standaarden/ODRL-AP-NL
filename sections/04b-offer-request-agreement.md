@@ -7,7 +7,7 @@
 Op elk niveau uit [[[#niveaus]]] kan beleid drie stappen doorlopen: een aanbod (`odrl:Offer`), een verzoek (`odrl:Request`) en een overeenkomst (`odrl:Agreement`). Een aanbod stelt de voorwaarden voor iedere afnemer. Een overeenkomst legt vast wat voor één afnemer geldt.
 
 | Niveau | Aanbod | Overeenkomst |
-|---|---|---|
+| --- | --- | --- |
 | Dataset | de voorwaarden waaronder de dataset wordt verstrekt | de verstrekking aan één afnemer, met haar beperkingen |
 | Informatiemodel | de gegevens die verstrekt kunnen worden | de gegevens die één afnemer krijgt |
 | Applicatie | de operaties en velden die een API of gebruikersinterface biedt | de toegang van één applicatie of gebruiker |
@@ -25,7 +25,7 @@ Een verzoek komt in dit profiel altijd voort uit een aanbod. Een verzoek zonder 
 De relaties tussen aanbod, verzoek en overeenkomst worden vastgelegd met `prov:wasDerivedFrom` uit [[PROV-O]]. De beleidssoorten aan beide kanten bepalen de betekenis van de relatie.
 
 | Van | Naar | Betekenis |
-|---|---|---|
+| --- | --- | --- |
 | `odrl:Request` | `odrl:Offer` | het verzoek vraagt om het aanbod |
 | `odrl:Agreement` | `odrl:Offer` | de overeenkomst aanvaardt het aanbod |
 | `odrl:Agreement` | `odrl:Request` | de overeenkomst beantwoordt het verzoek |
@@ -59,7 +59,7 @@ In [[DSP]] komen een aanbieder en een afnemer via een aanbod, een verzoek en een
 Bij gebruik van DSP MOET het verzoek van de afnemer een `odrl:Request` zijn.
 
 | Dit profiel | DSP |
-|---|---|
+| --- | --- |
 | `odrl:Offer` | aanbod bij een dataset in de catalogus |
 | `odrl:Request` | de eigenschap `offer` in het ContractRequestMessage |
 | `odrl:Agreement` | het ContractAgreementMessage |

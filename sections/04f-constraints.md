@@ -87,7 +87,7 @@ De ODRL Visualisation Note [[ODRL-VIS]] beschrijft een conventie voor de weergav
 Een `apnl:Verwerkingsverzoek` is de Linked Data-weergave van een Access Evaluation-verzoek uit [[AUTHZEN]], met alle gegevens die nodig zijn om de beslissing te nemen.
 
 | AuthZEN | Linked Data |
-|---|---|
+| --- | --- |
 | `subject` | `apnl:subject`, één knoop |
 | `action` | `apnl:action`, één knoop |
 | `resource` | `apnl:resource`, één knoop |

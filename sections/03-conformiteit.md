@@ -2,10 +2,10 @@
 
 **Baseline.** De eisen die [[ODRL]] 2.2 al stelt; de profielverklaring volgens [[ODRL-PROFILE-BP]].
 
-**Overzicht normatieve uitspraken**
+**Overzicht normatieve uitspraken:**
 
 | nr | uitspraak | niveau (MOET / AANBEVOLEN / MAG) | sectie |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | SHOULD: asset types (hiërarchieën) | ZOU MOETEN | [[[#im-assets]]] |
 | 2 | Een overheidsorganisatie als partij wordt geïdentificeerd met haar TOOI-identifier | AANBEVOLEN | [[[#im-partijen]]] |
 | 3 | Een doelgroep wordt gemodelleerd als PartyCollection, niet als Party | AANBEVOLEN | [[[#im-partijen]]] |

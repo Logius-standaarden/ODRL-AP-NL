@@ -27,7 +27,7 @@ Het is AANBEVOLEN om een doelgroep (alle burgers, de inwoners van een gemeente, 
 Een PartyCollection voor een maatschappelijke doelgroep MOET met `dct:type` het begrip voor die doelgroep uit een beheerd register dragen. Voor Nederlandse doelgroepen is dat het begrippenschema *doelgroep* van [[TOOI]]. Daarnaast MAG de collectie met `skos:exactMatch` of `skos:closeMatch` worden gekoppeld aan verwante begrippen, zoals de categorieën van betrokkenen in [[DPV]] voor internationale uitwisseling. Een subset erft het type van haar `odrl:source` en herhaalt het niet.
 
 | Doelgroep | TOOI | DPV |
-|---|---|---|
+| --- | --- | --- |
 | burger | `tooikern:c_f6ae0e63` | `dpv:Citizen` |
 | bedrijf | `tooikern:c_58a8bb1a` | `dpv:ForProfitOrganisation` |
 | overheid | `tooikern:c_43cbb495` | `dpv:GovernmentalOrganisation` |

@@ -2,12 +2,12 @@
 
 De sleutelwoorden MOET, MOET NIET, VEREIST, MAG NIET, ZOU MOETEN, ZOU NIET
 MOETEN, AANBEVOLEN en OPTIONEEL in dit document worden geïnterpreteerd zoals
-beschreven in [[rfc2119]].
+beschreven in [[RFC2119]].
 
-**Brugtabel**
+**Brugtabel:**
 
 | Nederlandse term | ODRL-term | herkomst | sectie |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | partij | `odrl:Party` | ODRL 2.2 | [[[#im-partijen]]] |
 | doelgroep | `odrl:PartyCollection` | ODRL 2.2 | [[[#im-partijen]]] |
 | … | … | … | … |

@@ -49,12 +49,12 @@ Veel toegangsbeleid binnen de overheid wordt beperkt tot een gegeven doelbinding
 
 ## Niveaus van toegangsbeleid {#niveaus}
 
-*Niet normatief*
+*Niet normatief.*
 
 Toegangsbeleid bestaat op meerdere niveaus. Het niveau volgt uit het object waartoe toegang wordt verleend.
 
 | Niveau | Object | Vraag die het beleid beantwoordt | Voorbeeld |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Dataset | een dataset uit een catalogus [[DCAT-AP-NL]] | onder welke voorwaarden krijgt een afnemer de dataset, en welke beperkingen gelden voor het gebruik | de systematische verstrekking uit de BRP |
 | Informatiemodel | objecttypen, attributen en relaties binnen de dataset | wat mag een afnemer binnen de dataset | de gegevens in de bijlagen van een autorisatiebesluit |
 | Applicatie | een API of gebruikersinterface, met operaties en velden | welke gebruiker krijgt in welke context welke operatie en welke velden | het beleid dat een Policy Decision Point uitvoert, zie [[[#im-technisch-beleid]]] |
