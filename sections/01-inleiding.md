@@ -14,28 +14,13 @@ Nederlandse overheden (Rijk, provincies, gemeenten en waterschappen) en instelli
 
 ## Scope
 
-Het profiel gaat over toegangsbeleid voor gegevensverwerkingen bij het uitvoeren van publieke taken.
+Het profiel gaat over toegangsbeleid voor [=gegevensverwerkingen=] bij het uitvoeren van [=publieke taken=].
 
-Gegevensverwerking heeft hier de brede betekenis die de AVG aan verwerking geeft. Raadplegen, verstrekken, combineren, archiveren en vernietigen vallen eronder, en ook een functie van een applicatie of een operatie van een API.
+ODRL-AP-NL is een applicatieprofiel en geen domeinprofiel in de zin van [[ODRL-PROFILE-BP]]. Het bevat richtlijnen en vocabulaires voor het vastleggen van dit beleid in ODRL. Daaronder vallen overheidsbrede patronen ([[[#informatiemodel]]]) en richtlijnen voor domeinprofielen.
 
-Publieke taken zijn de wettelijke taken van overheden en de wettelijke plichten van private organisaties, zoals onderwijsinstellingen en zorgverzekeraars. Het profiel volgt daarin de term van het Federatief Datastelsel. Publieke taken omvatten zowel de uitvoering van processen en dienstverlening als het beschikbaar maken van gegevens voor maatschappelijke opgaven, zoals analyse over meerdere datasets.
+De aansluiting op andere modellen en vocabulaires, waaronder [[DCAT-AP-NL]], staat in [[[#linked-data]]].
 
-ODRL-AP-NL is een applicatieprofiel en geen domeinprofiel in de zin van [[ODRL-PROFILE-BP]]. Het bevat eisen en aanbevelingen voor het gebruik van ODRL binnen deze scope, ook voor wie een domeinprofiel opstelt.
-
-Binnen scope:
-
-- richtlijnen en vocabulaires voor patronen in toegangsbeleid die overheidsbreed voorkomen;
-- de relatie met andere modellen, waaronder de integratie met [[DCAT-AP-NL]], zie [[[#ld-dcat-ap-nl]]];
-- aanbevelingen en eisen voor domeinprofielen.
-
-Buiten scope:
-
-- de domeinprofielen zelf;
-- de inhoud van het beleid;
-- beleid met een ander onderwerp dan gegevensverwerking:
-  - aanspraak op een overheidsvoorziening. Daarvoor kan [[CCCEV]] worden gebruikt;
-  - toegang tot fysieke objecten;
-  - normen voor datakwaliteit. Daarvoor kan [[DQV]] worden gebruikt.
+Buiten de scope vallen de domeinprofielen zelf en de inhoud van het beleid. Beleid met een ander onderwerp dan gegevensverwerking valt ook buiten de scope: de aanspraak op een overheidsvoorziening, de toegang tot fysieke objecten en normen voor datakwaliteit. Voor het eerste kan [[CCCEV]] worden gebruikt, voor het laatste [[DQV]].
 
 <div class="issue" title="[2a] Patroon: medewerker in organisatie en afdeling">
 Beleid kan gebruikt worden om een concept uit te drukken als "medewerker van afdeling X met rol Y". Mogelijk kan hier, net zoals voor doelgroepen als PartyCollection met refinements, een vergelijkbare structuur voor ontwikkeld worden.
@@ -74,4 +59,8 @@ In de gesprekken bleek dat er een sterke koppeling lijkt te zijn tussen de genoe
 Er moet nog verkend worden met MIM-specialisten of die koppeling echt één op één standhoudt. Het toekomstbeeld van niveaus die direct vertaald kunnen worden naar MIM-modellen op de corresponderende niveaus werd als waardevol gezien.
 </div>
 
-## Leeswijzer
+## Levenscyclus van toegangsbeleid {#levenscyclus}
+
+Het profiel stelt eisen aan de levenscyclus van toegangsbeleid. De totstandkoming verloopt via een aanbod, een verzoek en een overeenkomst, zie [[[#im-beleidssoorten]]]. De eisen aan versies van beleid en aan de periode waarin een versie geldt, staan in [[[#im-versies]]].
+
+De fase in de totstandkoming staat los van het niveau uit [[[#niveaus]]]. Een aanbod op een dataset is een eerdere fase dan een overeenkomst op die dataset, geen hoger niveau.

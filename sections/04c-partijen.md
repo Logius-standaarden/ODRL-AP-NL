@@ -84,3 +84,7 @@ Het profiel moet kiezen hoe om te gaan met het definiëren van leftOperands. Een
 </div>
 
 **Meerdere groepen.** Een PartyCollection heeft ten hoogste één `odrl:source`, en meerdere refinements vormen een doorsnede. Een vereniging van groepen wordt daarom niet als één collectie vastgelegd, maar als een regel per groep, of als subsets van een bestaande, ruimere collectie. Bij opsombare partijen, zoals organisaties, MAG het lidmaatschap ook per partij met `odrl:partOf` worden vastgelegd.
+
+<div class="note" title="Machtiging en vertegenwoordiging">
+Een partij kan een gemachtigde, een vertegenwoordiger of een gemandateerde zijn, of een geautomatiseerde agent die namens een ander handelt. Het profiel schrijft niet voor hoe dat wordt gemodelleerd.
+</div>

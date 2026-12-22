@@ -11,7 +11,7 @@ Er moet gekozen worden hoe het profiel weer te geven. DCAT-AP-NL benoemt alle re
 </div>
 
 <section id="im-policy" data-include="sections/04a-policy.md" data-include-format="markdown"></section>
-<section id="im-offer-request-agreement" data-include="sections/04b-offer-request-agreement.md" data-include-format="markdown"></section>
+<section id="im-beleidssoorten" data-include="sections/04b-beleidssoorten.md" data-include-format="markdown"></section>
 <section id="im-partijen" data-include="sections/04c-partijen.md" data-include-format="markdown"></section>
 <section id="im-regels" data-include="sections/04d-regels.md" data-include-format="markdown"></section>
 <section id="im-assets" data-include="sections/04e-assets.md" data-include-format="markdown"></section>

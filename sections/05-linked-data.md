@@ -25,6 +25,10 @@ ODRL 2.2 zelf definieert de rightOperand als een enkelvoudige waarde (DatatypePr
 Het profiel definieert eigen termen, zoals `:conformsToPolicy`. Het krijgt daarom een eigen ontologie. Het voorvoegsel daarvan dient nog wel gekozen te worden. `odrlapnl` lijkt het meest logisch gezien de keuze voor 'dcatapnl-sh' bij DCAT-AP-NL.
 </div>
 
+<div class="issue" title="[62] Opzet van de SHACL-shapes">
+DCAT-AP-NL definieert alleen de shapes die het toevoegt aan DCAT-AP. Wie valideert, gebruikt beide sets. Voor ODRL bestaat geen Europees profiel om op voort te bouwen. @Wessel zoekt uit hoe ODRL-AP-NL zijn shapes opzet (schrijversgroep van 27 november 2026).
+</div>
+
 <div class="issue" title="[36] Namespace en URI-patroon">
 De namespace `https://standaarden.overheid.nl/odrl-ap-nl/` is een werkversie. Voorstel van @Wessel is om het te publiceren onder `https://identifier.overheid.nl/`, met een eigen pad voor ODRL-AP-NL. Logius beheert dat domein en leidt verzoeken door tot en met dat pad. De beheerder van het profiel bouwt zelf de resolver voor alles daarachter. @Wessel stemt het voorstel af binnen Logius.
 </div>
