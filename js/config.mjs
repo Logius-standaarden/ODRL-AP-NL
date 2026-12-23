@@ -55,7 +55,7 @@ loadRespecWithConfiguration({
       publisher: "W3C Data Privacy Vocabularies and Controls CG"
     },
     "DCAT-AP-NL": {
-      href: "https://docs.geostandaarden.nl/dcat/dcat-ap-nl/",
+      href: "https://docs.geostandaarden.nl/dcat/dcat-ap-nl30/",
       title: "DCAT-AP-NL",
       publisher: "Geonovum"
     },

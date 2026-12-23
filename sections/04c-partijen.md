@@ -2,7 +2,7 @@
 
 ## Identificatie van partijen
 
-Het is AANBEVOLEN om een overheidsorganisatie als `odrl:Party` te identificeren met haar identifier uit [[TOOI]], als IRI van de partij. TOOI kent een register per soort organisatie, zie [[[#reg-tooi]]]. De identifier verwijst naar de registratie met naam, soort en overige kenmerken van de organisatie; een policy herhaalt die niet en volstaat met een `rdfs:label`.
+Het is AANBEVOLEN om een overheidsorganisatie als `odrl:Party` te identificeren met haar identifier uit [[TOOI]], als IRI van de partij. TOOI kent een register per soort organisatie. De identifier verwijst naar de registratie met naam, soort en overige kenmerken van de organisatie; een policy herhaalt die niet en volstaat met een `rdfs:label`.
 
 <aside class="example" title="Een gemeente als partij">
 
@@ -16,7 +16,7 @@ Het is AANBEVOLEN om een overheidsorganisatie als `odrl:Party` te identificeren 
 
 </aside>
 
-<div class="issue" title="Partijen die geen overheidsorganisatie zijn">
+<div class="issue" title="[20] Partijen die geen overheidsorganisatie zijn">
 Voor organisaties buiten TOOI (bedrijven, zorgaanbieders, onderwijsinstellingen) en voor de identificatie van natuurlijke personen is nog geen keuze gemaakt. Kandidaten: OIN, KVK-nummer, en voor personen het uitgangspunt dat zij in gepubliceerd beleid nooit individueel maar alleen als doelgroep voorkomen.
 </div>
 
@@ -27,7 +27,7 @@ Het is AANBEVOLEN om een doelgroep (alle burgers, de inwoners van een gemeente, 
 Een PartyCollection voor een maatschappelijke doelgroep MOET met `dct:type` het begrip voor die doelgroep uit een beheerd register dragen. Voor Nederlandse doelgroepen is dat het begrippenschema *doelgroep* van [[TOOI]]. Daarnaast MAG de collectie met `skos:exactMatch` of `skos:closeMatch` worden gekoppeld aan verwante begrippen, zoals de categorieën van betrokkenen in [[DPV]] voor internationale uitwisseling. Een subset erft het type van haar `odrl:source` en herhaalt het niet.
 
 | Doelgroep | TOOI | DPV |
-|---|---|---|
+| --- | --- | --- |
 | burger | `tooikern:c_f6ae0e63` | `dpv:Citizen` |
 | bedrijf | `tooikern:c_58a8bb1a` | `dpv:ForProfitOrganisation` |
 | overheid | `tooikern:c_43cbb495` | `dpv:GovernmentalOrganisation` |
@@ -79,20 +79,8 @@ ex:regel-inzage a odrl:Permission ;
 
 De refinement bepaalt wie tot de doelgroep behoort, niet hoe de PDP het kenmerk bij een toegangsverzoek vaststelt.
 
-<div class="issue" title="Erkende leftOperands">
-Het profiel mint geen eigen leftOperands, maar verklaart bestaande eigenschappen als `odrl:LeftOperand`; het voorbeeld gebruikt `foaf:age`. De lijst van erkende leftOperands komt in [[[#reg-leftoperands]]].
+<div class="issue" title="[21] Erkende leftOperands">
+Het profiel moet kiezen hoe om te gaan met het definiëren van leftOperands. Een beperkt aantal (bijvoorbeeld verwerkingsverzoek) zou in dit profiel gedefinieerd kunnen worden maar een overzicht van alle mogelijke leftOperands voor overheidscontext lijkt niet in scope. Mogelijk kan ook voor ODRL-AP-NL scope gekozen worden om leftOperands toe te staan zonder dat deze expliciet gedefinieerd hoeven te worden (en dus van ODRL 2.2 af te wijken daarin).
 </div>
 
 **Meerdere groepen.** Een PartyCollection heeft ten hoogste één `odrl:source`, en meerdere refinements vormen een doorsnede. Een vereniging van groepen wordt daarom niet als één collectie vastgelegd, maar als een regel per groep, of als subsets van een bestaande, ruimere collectie. Bij opsombare partijen, zoals organisaties, MAG het lidmaatschap ook per partij met `odrl:partOf` worden vastgelegd.
-
-<div class="issue" title="Vereniging van collecties">
-ODRL 2.2 kent geen set-operaties op collecties. Een benoemde vereniging vraagt een eigen term; het profiel definieert die niet. In te brengen bij de ODRL Community Group voor ODRL 3.
-</div>
-
-<div class="issue" title="Nog uit te werken">
-
-- Rol van een partij: eigenaar, partner, service provider (`org:Role`, NORA-rollen)
-- Machtiging en vertegenwoordiging (agents)
-- Identificatie van partijen buiten TOOI
-
-</div>

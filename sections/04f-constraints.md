@@ -1,25 +1,8 @@
 # Constraints en refinements
 
-<div class="note" title="Placeholder">
-Tekst van de werkgroep. Hier komen de Nederlandse leftOperands, operatoren en refinements.
-</div>
-
 **Baseline.** [[ODRL]] 2.2: de klassen Constraint en LogicalConstraint, en refinements op Action, Asset en Party.
 
-De leftOperands die het profiel erkent, staan in [[[#reg-leftoperands]]].
-
-<div class="issue" title="Inbreng werksessie 6 oktober 2026">
-
-- AuthZEN conformsToPolicy
-- Obligation & Prohibition Compliance Proving
-- Bijv. ≥ 18 jr: algoritme als actie met constraints
-- Constraint & refinement: doel, doelgroep, kanaal, rol, conformsToPolicy (voorbereid)
-- Doelbinding (voorbereid)
-- Kanaal/verstrekkingsvorm (voorbereid)
-
-</div>
-
-<div class="issue" title="Locatiegebonden voorwaarden">
+<div class="issue" title="[29] Locatiegebonden voorwaarden">
 Inbreng van Niels (18 november 2026). Voor de Green Deal Data Space zijn location policies uitgewerkt als aanvulling op de policies van [[DSP]]. Zij maken toegang afhankelijk van locatie en detailniveau: een afnemer ziet een deel van het gebied wel en een deel niet, of een deel gedetailleerd en een deel geaggregeerd. Niels heeft ze vastgelegd als OGC Building Block. Te bespreken: of het profiel hiervoor leftOperands erkent.
 </div>
 
@@ -87,8 +70,12 @@ ex:vw-technisch a odrl:Constraint , dpv:TechnicalMeasure ;
 
 </aside>
 
-<div class="issue" title="Verwijzing naar technisch beleid">
-De vorm van de rightOperand is nog niet vastgelegd. Te bespreken: of het profiel die verwijzing uitschrijft, en zo ja hoe. Kandidaten: een beschrijving van het beleidsbestand met formaat, locatie, ingang en hash; een verwijzing naar een beleidsbundel met versie; een verwijzing naar het Policy Decision Point dat het beleid uitvoert.
+<div class="issue" title="[30] Verwijzing naar technisch beleid">
+De vorm van de rightOperand is nog niet vastgelegd. Te bespreken: of het profiel die verwijzing uitschrijft, en zo ja hoe. Waarschijnlijk zal dit niet vastgelegd worden in dit profiel aangezien de structuur kan verschillen per PDP. Waarschijnlijk zal OpenFTV zijn eigen klasse hiervoor definiëren; maar die zal niet op dit niveau afgedwongen of aanbevolen worden.
+</div>
+
+<div class="issue" title="[46b] Weergave van technische en organisatorische invulling">
+De ODRL Visualisation Note [[ODRL-VIS]] beschrijft een conventie voor de weergave van de technische en organisatorische invulling van voorwaarden. Het is niet zeker dat de Note internationaal wordt overgenomen. Voorstel (werkgroep van 24 november 2026, nog niet in de schrijversgroep besproken): de conventie hier opnemen als Nederlandse conventie, en niet naar de Note verwijzen als baseline.
 </div>
 
 ### LeftOperand `apnl:verwerkingsverzoek` {#im-verwerkingsverzoek}
@@ -100,7 +87,7 @@ De vorm van de rightOperand is nog niet vastgelegd. Te bespreken: of het profiel
 Een `apnl:Verwerkingsverzoek` is de Linked Data-weergave van een Access Evaluation-verzoek uit [[AUTHZEN]], met alle gegevens die nodig zijn om de beslissing te nemen.
 
 | AuthZEN | Linked Data |
-|---|---|
+| --- | --- |
 | `subject` | `apnl:subject`, één knoop |
 | `action` | `apnl:action`, één knoop |
 | `resource` | `apnl:resource`, één knoop |
@@ -168,14 +155,14 @@ Een verwerkingsverzoek in JSON MOET met een JSON-LD-context naar deze weergave t
 
 Een subprofiel MAG een subklasse van `apnl:Verwerkingsverzoek` definiëren die vastlegt welke eigenschappen subject, action, resource en context dragen.
 
-<div class="issue" title="Verwerkingsverzoek van een subprofiel">
-Nog niet vastgelegd is hoe een constraint aangeeft welke subklasse van `apnl:Verwerkingsverzoek` het technische beleid verwacht. Kandidaten: een leftOperand per subprofiel onder `apnl:verwerkingsverzoek`; een eigenschap van het technische beleid waarnaar de rightOperand verwijst.
+<div class="issue" title="[31] Verwerkingsverzoek van een subprofiel">
+Er is nog niet vastgelegd hoe een constraint aangeeft welke subklasse van `apnl:Verwerkingsverzoek` het technische beleid verwacht.
 </div>
 
-<div class="issue" title="Aansluiting op de ODRL-klassen">
-Te bespreken: of de knopen van het verzoek de ODRL-klassen dragen (subject als `odrl:Party`, action als `odrl:Action`, resource als `odrl:Asset`), zodat een verzoek rechtstreeks tegen de partijen, handelingen en doelobjecten van een regel te leggen is.
+<div class="issue" title="[32] Aansluiting op de ODRL-klassen">
+Te bespreken: of de AuthZEN-velden ook gekoppeld worden aan corresponderende ODRL-klassen (subject als `odrl:Party`, action als `odrl:Action`, resource als `odrl:Asset`).
 </div>
 
-<div class="issue" title="Context en naamgeving">
+<div class="issue" title="[33] Context en naamgeving">
 De JSON-LD-context voor verwerkingsverzoeken hoort in [[AUTHZEN-NLGOV]]. Die legt nu alleen vast dat een verzoek aan een Linked Data-weergave gekoppeld moet zijn. De namen en IRI's in deze paragraaf zijn een werkversie, ook de keuze tussen een Nederlandse en een Engelse naam voor de klasse.
 </div>
